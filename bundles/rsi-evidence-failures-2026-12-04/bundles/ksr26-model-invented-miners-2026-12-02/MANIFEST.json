@@ -1,0 +1,22 @@
+{
+  "schema": "cain42.ksr26.manifest.v1",
+  "study": "KSR-26-MODEL-INVENTED-SUBGOAL-MINERS",
+  "bundle_name": "ksr26-model-invented-miners-2026-12-02",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-02T21:51:50Z",
+  "files": {
+    "KSR26_API_CALLS.jsonl": "cdf065480dde829d3469c37d45686d7a0c0744b8f88a2a64bb98bfb9b688dc81",
+    "KSR26_FREEZE.json": "6b740473a80c7e880753b9ab95d67b94324b422d619a9550740b7c2c00c94796",
+    "KSR26_GATES.json": "e8fd326d3d3d795ca8286de9007a04bbc2ed24a9c15ddc5872f2e4fe68cdcba3",
+    "KSR26_GENERATION.json": "f08540b68c394b7301d086a6da981cb4b0fb834828a80caf4eaf54d35812df88",
+    "KSR26_MINER_G1.py": "e3b91301da1535bc46e02a74f5c5ea9268f8a8dafc1ab3bf7bb14b48ecd2dfe1",
+    "KSR26_MINER_G2.py": "8be3f056aac9e5178a9f92f5f77bfa4a8b895e42cdd4db8b05781ce1783e8a3d",
+    "KSR26_MINER_G3.py": "f16d4c8b614e79bfb06afe01bea83b258834ba9e1f285c1cb9d2cf1324d6b0cb",
+    "KSR26_REPORT.md": "7f962cb38651cdef978bbb7807ab50b72d2b1b6a8113aace1fe95011867f8f78",
+    "KSR26_RESULTS.json": "becc665f466f46f77a298d05b06df71bda19aec835d8afbd6db86411737e595f",
+    "KSR26_ROWS.json": "e233aabac26a201475703461c0ec8d325d2fcc631add1876f2926d3ebc8d876d",
+    "KSR26_TAMPER.json": "b9a3f7d61d8baad7c2faeb052cdcae90fd6ce0b1b2e388798e3e380651cdf77f",
+    "verify_ksr26_offline.py": "558dd4fb87c532ce81d455d0425ea776279ef096146ffcb4f8d8cc1cc76469c9"
+  }
+}

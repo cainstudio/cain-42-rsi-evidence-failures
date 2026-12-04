@@ -1,0 +1,27 @@
+{
+  "schema": "cain42.ksr23r.negatives.v1",
+  "count": 2,
+  "items": [
+    {
+      "id": "H19R",
+      "name": "LIVE_CLAUDE_FREE_FORM_INVENTION",
+      "sesoi": 0.04,
+      "arm_status": "SCORED",
+      "n_worlds": 16,
+      "pooled_mean_diff": 0.106445,
+      "sd": 0.092916,
+      "p_one_sided_t": 0.00017964792898085216,
+      "mde80": 0.057758,
+      "p_vs_sesoi": 0.005956164303483775,
+      "power_for_sesoi": "UNDERPOWERED",
+      "status": "SUPPORTED",
+      "decision": "CONFIRMED"
+    },
+    {
+      "id": "NEG-EXT-REPRO-0",
+      "name": "ZERO_EXTERNAL_REPRODUCTIONS",
+      "status": "PENDING",
+      "note": "External independent reproduction remains 0. Not repairable by this session."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "cain42.ksr23r.correction-matrix.v1",
+  "corrections": [
+    {
+      "id": "C1",
+      "defect": "Track 2A extractor returned empty code; n=0 scored as 0.000 negative",
+      "fix": "validating extractor + typed refusal + n=0 => BLOCKED",
+      "status": "FIXED",
+      "evidence": "KSR23R_TRACK2A.json"
+    },
+    {
+      "id": "C2",
+      "defect": "NR_MATCHED under-spent (mean 1112.2), so 'exact parity' was not exact",
+      "fix": "static controls pad to the exact offered budget",
+      "status": "FIXED",
+      "evidence": "KSR23R_PARITY.json"
+    },
+    {
+      "id": "C3",
+      "defect": "H13 'matched budget' ablation spent 359 vs 1120",
+      "fix": "non-composition control offered 40 generations (up to 5.7x the budget); realized spend 168-4866; the corrected gain is UNDERPOWERED, not a clean matched-budget confirmation",
+      "status": "MEASURED",
+      "evidence": "H13R"
+    },
+    {
+      "id": "C4",
+      "defect": "ADV-08 ratio conflated a starved control with an overrun",
+      "fix": "equality test on every row",
+      "status": "FIXED",
+      "evidence": "KSR23R_ADVERSARIAL.json"
+    },
+    {
+      "id": "C5",
+      "defect": "'Autonomous invention' was a declared regime->operator lookup",
+      "fix": "map-ablation arm isolates the map's contribution",
+      "status": "MEASURED",
+      "evidence": "H11R"
+    },
+    {
+      "id": "C6",
+      "defect": "headline endpoint is a depth-2 closure",
+      "fix": "depth-3 generalisation probe",
+      "status": "MEASURED",
+      "evidence": "depth3"
+    },
+    {
+      "id": "C7",
+      "defect": "Track 2B lesson text claimed a failed task was 'fixed'",
+      "fix": "lesson audit tied to the final verdict",
+      "status": "FIXED",
+      "evidence": "KSR23R_TRACK2B_CORRECTION.json"
+    },
+    {
+      "id": "C8",
+      "defect": "KEYSTONE was given an empty baseline, so the required numpy import was always refused and Track 2A could never pass its gate",
+      "fix": "guard compares against the task's declared contract baseline; numpy pre-approved, all other added capabilities still refused",
+      "status": "FIXED",
+      "evidence": "KSR23R_TRACK2A.json"
+    }
+  ]
+}

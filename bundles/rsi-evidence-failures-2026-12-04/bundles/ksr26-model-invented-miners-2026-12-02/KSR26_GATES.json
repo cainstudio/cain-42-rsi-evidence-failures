@@ -1,0 +1,38 @@
+{
+ "G1_CHARGED_PARITY": {
+  "passed": true,
+  "detail": "896 rows; 1x=1120, 2x=2240"
+ },
+ "G2_NO_TRUNCATION": {
+  "passed": true,
+  "detail": "3 calls, stop_reason=['end_turn']"
+ },
+ "G3_API_CAP": {
+  "passed": true,
+  "detail": "$0.071374 of $1.00"
+ },
+ "G4_AST_GUARD": {
+  "passed": true,
+  "detail": {
+   "1": [],
+   "2": [],
+   "3": []
+  }
+ },
+ "G5_PROOFLOOP_BWRAP": {
+  "passed": true,
+  "detail": "every model-arm row executed in bwrap --unshare-all, repo read-only, no network"
+ },
+ "G6_FALSEWORK": {
+  "passed": true,
+  "detail": {
+   "1": "REAL",
+   "2": "REAL",
+   "3": "REAL"
+  }
+ },
+ "G7_VERIFIER_AND_TAMPER": {
+  "passed": true,
+  "detail": "KSR-26 offline verifier: 86/86 checks pass (in bwrap); tamper 12/12 rejected"
+ }
+}

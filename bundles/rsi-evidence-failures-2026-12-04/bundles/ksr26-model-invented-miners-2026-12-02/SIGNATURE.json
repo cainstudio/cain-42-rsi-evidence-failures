@@ -1,0 +1,10 @@
+{
+  "schema": "cain42.ksr26.signature.v1",
+  "algorithm": "Ed25519",
+  "bundle_name": "ksr26-model-invented-miners-2026-12-02",
+  "merkle_root": "51e7d72ba5b81462b14e1bde91d8d4d344259d791fc665a1782dfe84a73e254a",
+  "manifest_sha256": "376c5b33236ef235a30c180ec59aa64c7575e8704334a50111f7eb63dec6c843",
+  "public_key_hex": "d3855d76dec8ee3bc0af431dc2711ffa8d68a325d0fd8d60b5fa62a67b60cc0b",
+  "signature_hex": "30903fe0acb8525b199707151f475465128970d40d6c501061f76de968364aa52347e80a81bc5e73ba4216865e3ba74548027bd402f3c57589f4a84127a53a0e",
+  "signed_at": "2026-12-02T21:51:50Z"
+}

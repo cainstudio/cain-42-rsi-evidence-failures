@@ -1,0 +1,21 @@
+{
+  "schema": "cain42.ksr23r.track2b-report-correction.v1",
+  "original_claims": 2,
+  "inconsistent_claims": 1,
+  "audit": [
+    {
+      "task_id": "T03_INTERVAL_ARITH",
+      "claimed_fixed_in_lesson": true,
+      "final_trinity_pass": false,
+      "consistent": false,
+      "lesson": "T03_INTERVAL_ARITH: fixed SyntaxError: invalid syntax (<candidate.py>, line 1) via Trinity feedback"
+    },
+    {
+      "task_id": "T05_DPLL_SAT",
+      "claimed_fixed_in_lesson": true,
+      "final_trinity_pass": true,
+      "consistent": true,
+      "lesson": "T05_DPLL_SAT: fixed SyntaxError: invalid syntax (<candidate.py>, line 1) via Trinity feedback"
+    }
+  ]
+}

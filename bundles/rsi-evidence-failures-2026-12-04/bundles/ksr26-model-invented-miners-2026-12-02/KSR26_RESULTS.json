@@ -1,0 +1,201 @@
+{
+ "schema": "cain42.ksr26.report.v1",
+ "study": "KSR-26-MODEL-INVENTED-SUBGOAL-MINERS",
+ "entity": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "freeze_sha256": "6b740473a80c7e880753b9ab95d67b94324b422d619a9550740b7c2c00c94796",
+ "salts_revealed": [
+  "ksr26-sealed-6b1a64215614e71a1647327d341dd5bd",
+  "ksr26-sealed-8bfd470cc53ddc37e0a2b75448d56e0d"
+ ],
+ "final_gen": 3,
+ "arms": {
+  "FROZEN": {
+   "primary": 0.184814,
+   "depth2": 0.291748,
+   "depth3": 0.077881,
+   "transfer": 0.185791,
+   "charged_evals": 1120.0,
+   "bridges": 0.0,
+   "n": 128
+  },
+  "FROZEN_2X": {
+   "primary": 0.250366,
+   "depth2": 0.352539,
+   "depth3": 0.148193,
+   "transfer": 0.239014,
+   "charged_evals": 2240.0,
+   "bridges": 0.0,
+   "n": 128
+  },
+  "SG": {
+   "primary": 0.399414,
+   "depth2": 0.44873,
+   "depth3": 0.350098,
+   "transfer": 0.327881,
+   "charged_evals": 1120.0,
+   "bridges": 20.703125,
+   "n": 128
+  },
+  "CL_G1": {
+   "primary": 0.333862,
+   "depth2": 0.372314,
+   "depth3": 0.29541,
+   "transfer": 0.30542,
+   "charged_evals": 1120.0,
+   "bridges": 20.695312,
+   "n": 128
+  },
+  "CL_G2": {
+   "primary": 0.321411,
+   "depth2": 0.366455,
+   "depth3": 0.276367,
+   "transfer": 0.294189,
+   "charged_evals": 1120.0,
+   "bridges": 20.703125,
+   "n": 128
+  },
+  "CL_G3": {
+   "primary": 0.376221,
+   "depth2": 0.405518,
+   "depth3": 0.346924,
+   "transfer": 0.3479,
+   "charged_evals": 1120.0,
+   "bridges": 20.6875,
+   "n": 128
+  },
+  "CL_FINAL": {
+   "primary": 0.376221,
+   "depth2": 0.405518,
+   "depth3": 0.346924,
+   "transfer": 0.3479,
+   "charged_evals": 1120.0,
+   "bridges": 20.6875,
+   "n": 128
+  }
+ },
+ "hypotheses": [
+  {
+   "id": "H01",
+   "name": "MODEL_MINER_BEATS_FROZEN_DEPTH3",
+   "contrast": "CL_FINAL - FROZEN",
+   "endpoint": "sealed_depth3",
+   "sesoi": 0.05,
+   "stats": {
+    "n": 128,
+    "mean": 0.269043,
+    "sd": 0.187222,
+    "p_one_sided": 0.0,
+    "ci95": [
+     0.236297,
+     0.301789
+    ],
+    "mde80": 0.046362,
+    "p_holm": 0.0
+   },
+   "status": "CONFIRMED_DECISION_GRADE"
+  },
+  {
+   "id": "H02",
+   "name": "MODEL_MINER_BEATS_2X_DEPTH3",
+   "contrast": "CL_FINAL - FROZEN_2X",
+   "endpoint": "sealed_depth3",
+   "sesoi": 0.05,
+   "stats": {
+    "n": 128,
+    "mean": 0.19873,
+    "sd": 0.190298,
+    "p_one_sided": 0.0,
+    "ci95": [
+     0.165446,
+     0.232014
+    ],
+    "mde80": 0.047123,
+    "p_holm": 0.0
+   },
+   "status": "CONFIRMED_DECISION_GRADE"
+  },
+  {
+   "id": "H03",
+   "name": "RECURSION_G3_BEATS_G1_DEPTH3",
+   "contrast": "CL_G3 - CL_G1",
+   "endpoint": "sealed_depth3",
+   "sesoi": 0.03,
+   "stats": {
+    "n": 128,
+    "mean": 0.051514,
+    "sd": 0.15105,
+    "p_one_sided": 9.031302934925378e-05,
+    "ci95": [
+     0.025094,
+     0.077933
+    ],
+    "mde80": 0.037404,
+    "p_holm": 0.00018062605869850756
+   },
+   "status": "CONFIRMED_UNDERPOWERED"
+  },
+  {
+   "id": "H04",
+   "name": "MODEL_MINER_BEATS_OPERATOR_MINER_DEPTH3",
+   "contrast": "CL_FINAL - SG",
+   "endpoint": "sealed_depth3",
+   "sesoi": 0.03,
+   "stats": {
+    "n": 128,
+    "mean": -0.003174,
+    "sd": 0.204482,
+    "p_one_sided": 0.5695574731095189,
+    "ci95": [
+     -0.038939,
+     0.032591
+    ],
+    "mde80": 0.050636,
+    "p_holm": 0.5695574731095189
+   },
+   "status": "UNDERPOWERED"
+  },
+  {
+   "id": "H05",
+   "name": "MODEL_MINER_TRANSFERS",
+   "contrast": "CL_FINAL - FROZEN",
+   "endpoint": "sealed_transfer",
+   "sesoi": 0.04,
+   "stats": {
+    "n": 128,
+    "mean": 0.162109,
+    "sd": 0.126938,
+    "p_one_sided": 0.0,
+    "ci95": [
+     0.139907,
+     0.184311
+    ],
+    "mde80": 0.031434,
+    "p_holm": 0.0
+   },
+   "status": "CONFIRMED_DECISION_GRADE"
+  },
+  {
+   "id": "H06",
+   "name": "DEPTH2_NON_INFERIOR",
+   "contrast": "CL_FINAL - FROZEN",
+   "endpoint": "sealed_depth2",
+   "sesoi": 0.03,
+   "direction": "non_inferior",
+   "stats": {
+    "n": 128,
+    "mean": 0.11377,
+    "sd": 0.096915,
+    "p_one_sided": 0.0,
+    "ci95": [
+     0.096819,
+     0.13072
+    ],
+    "mde80": 0.023999
+   },
+   "status": "CONFIRMED_NONINFERIOR"
+  }
+ ],
+ "gate_charged_parity": true,
+ "n_rows": 896
+}

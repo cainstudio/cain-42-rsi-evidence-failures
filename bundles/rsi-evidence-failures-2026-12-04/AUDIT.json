@@ -1,0 +1,37 @@
+{
+ "schema": "cain42.rsi.failure_docket.v1",
+ "date": "2026-12-04",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "bundles": {
+  "genesis-omega3": {
+   "failure_class": "INTEGRITY_MISMATCH",
+   "prereg_actual": "81830d9fee190d0ff2b23bb75ae87fbd02460d5e7d25fa8163748c10b105c028",
+   "prereg_declared": "df57639493b670c126df34541da029b4ac0bea784bbc0ce1dbb0051f557fd13f",
+   "prereg_matches": false,
+   "merkle_verifier": "FAILED",
+   "verifier_exit": 1,
+   "meaning": "the bundle was modified after its manifest/Merkle root were produced; it is not presented as verified"
+  },
+  "ksr23r-correction": {
+   "failure_class": "MANIFEST_COVERAGE",
+   "declared": 15,
+   "present": 21,
+   "post_manifest_files": [
+    "KSR23R_FINAL_VERIFICATION.json",
+    "KSR23R_TAMPER.json",
+    "KSR23R_VERIFICATION_RESULTS.json"
+   ],
+   "merkle_verifier": "PASSED",
+   "signature_verifier": "PASSED",
+   "verifier_exit": 1,
+   "meaning": "core record (Merkle + Ed25519) verifies; 3 files were appended after the manifest and are not covered by the root",
+   "present_scope": 18
+  },
+  "ksr26-model-invented-miners": {
+   "failure_class": "NOT_REVERIFIABLE_SOURCE_WITHDRAWN",
+   "withdrawn_note": "Withdrawn 2026-12-03 from the public web root (IP rule: no source published; KSR-26 seal OMEGA-000001656 was DENIED). Moved, not deleted.",
+   "verifier_exit": 1,
+   "meaning": "the verifier re-reads miner source files that were withdrawn under the IP rule; the record cannot be re-executed from this bundle"
+  }
+ }
+}

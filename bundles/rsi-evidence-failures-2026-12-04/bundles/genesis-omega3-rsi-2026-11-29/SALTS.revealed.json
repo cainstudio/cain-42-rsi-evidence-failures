@@ -1,0 +1,8 @@
+{
+  "salts": {
+    "salt1": "genesis-omega3-salt1-2026-11-29-alpha",
+    "salt2": "genesis-omega3-salt2-2026-11-29-beta",
+    "salt3": "genesis-omega3-salt3-2026-11-29-gamma"
+  },
+  "commitment": "3c27c3a288a370b015d9cc394cf1a394f5395a9c8c2f25759e98bb5eb9cf0222"
+}

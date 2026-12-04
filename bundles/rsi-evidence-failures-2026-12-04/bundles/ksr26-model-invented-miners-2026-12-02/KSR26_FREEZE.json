@@ -1,0 +1,95 @@
+{
+ "schema": "cain42.ksr26.freeze.v1",
+ "frozen_at": "2026-12-02T21:40:13Z",
+ "prereg": {
+  "study": "KSR-26-MODEL-INVENTED-SUBGOAL-MINERS",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "model": "claude-sonnet-5-5",
+  "api_hard_cap_usd": 1.0,
+  "pilot_salt": "ksr26-pilot-dev-only",
+  "worlds_per_salt": 64,
+  "arms": [
+   "FROZEN",
+   "FROZEN_2X",
+   "SG",
+   "CL_G1",
+   "CL_G2",
+   "CL_G3",
+   "CL_FINAL"
+  ],
+  "selection_rule": "CL_FINAL = the generation with the highest mean development hold-out capability on the 8 pilot worlds (salt ksr26-pilot-dev-only); ties go to the later generation. Sealed worlds are never seen by the model or by the selection rule.",
+  "hypotheses": [
+   {
+    "id": "H01",
+    "name": "MODEL_MINER_BEATS_FROZEN_DEPTH3",
+    "contrast": "CL_FINAL - FROZEN",
+    "endpoint": "sealed_depth3",
+    "sesoi": 0.05
+   },
+   {
+    "id": "H02",
+    "name": "MODEL_MINER_BEATS_2X_DEPTH3",
+    "contrast": "CL_FINAL - FROZEN_2X",
+    "endpoint": "sealed_depth3",
+    "sesoi": 0.05
+   },
+   {
+    "id": "H03",
+    "name": "RECURSION_G3_BEATS_G1_DEPTH3",
+    "contrast": "CL_G3 - CL_G1",
+    "endpoint": "sealed_depth3",
+    "sesoi": 0.03
+   },
+   {
+    "id": "H04",
+    "name": "MODEL_MINER_BEATS_OPERATOR_MINER_DEPTH3",
+    "contrast": "CL_FINAL - SG",
+    "endpoint": "sealed_depth3",
+    "sesoi": 0.03
+   },
+   {
+    "id": "H05",
+    "name": "MODEL_MINER_TRANSFERS",
+    "contrast": "CL_FINAL - FROZEN",
+    "endpoint": "sealed_transfer",
+    "sesoi": 0.04
+   },
+   {
+    "id": "H06",
+    "name": "DEPTH2_NON_INFERIOR",
+    "contrast": "CL_FINAL - FROZEN",
+    "endpoint": "sealed_depth2",
+    "sesoi": 0.03,
+    "direction": "non_inferior"
+   }
+  ],
+  "gates": [
+   "G1 exact charged parity (1x=1120, 2x=2240) on every row",
+   "G2 every model call ends with stop_reason end_turn (0 truncations)",
+   "G3 API spend <= hard cap 1.00 USD; every call in KSR26_API_CALLS.jsonl",
+   "G4 AST guard: only numpy imported; no regime/depth_class/family/task_id/sealed names; no eval/exec/open/getattr/dunder access",
+   "G5 every sealed model-arm row executed inside PROOFLOOP bwrap --unshare-all",
+   "G6 FALSEWORK grade REAL on every generated miner",
+   "G7 offline verifier clean + tamper suite rejects every vector"
+  ],
+  "decision_rule": "RSD-1 four-outcome rule; Holm across H01-H05; H06 non-inferiority by CI lower bound > -SESOI. H04 is two-sided in interpretation: a NEGATIVE result (model miner worse than operator) is published."
+ },
+ "prereg_sha256": "232355d5deae0cc7ed3738c13d14f0d96c9742befe564425f7bc182b1dafeabb",
+ "salt_commitments": [
+  "3513391246472592aa32cbaa170f660514f2d5b78d189ad6624da8ef4ff80ce2",
+  "d6ce2847deea2ed81b5f08e9beeee9f378363393dfc3ccf96c5dc7c48dbb09b0"
+ ],
+ "code_sha256": {
+  "__init__.py": "29446b97a1c08917b63c27341710e8a7a11c02bed5a8b55df90e1726647920a5",
+  "freeze.py": "8a1b3685087a679bbf517ad4900b956d4738004da33ac5b0ace7ff2241b4e891",
+  "generate.py": "3a45e4cc4dba7528d871c30794a545428c565b53f0066dbce2e9bf8b961d7666",
+  "guard.py": "587c38d7d1b2ad158d43ab717d6de5f0bf981746bda56432e43298b0d095f2a5",
+  "harness.py": "deecc665c5b25af0e534d5a9da5db23307b0adc73bd26242836f5cbdf89d43af",
+  "prereg.py": "fc0cd3a91a6334f422ff18b6dc886fbd097d6ef65a6fcb3ae6e9453b07fb22c4",
+  "reference_miner.py": "1c6141fb27d84e120a475a56e152cd72a8e90ebe3ed9ed9000562c13feebf83c",
+  "sandbox.py": "cc95b0159242348eac2fa8b42aaa6b12427979564373937759f08433d1730114",
+  "sandbox_entry.py": "2e972d4c8ff6cdf174765436fb64841f37ccc1b0e7c5e65474feb4854e4c5b7d"
+ },
+ "note": "frozen before any KSR-26 API call; salts revealed only after the sealed run"
+}

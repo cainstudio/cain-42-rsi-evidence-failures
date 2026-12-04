@@ -1,0 +1,1 @@
+Withdrawn 2026-12-03 from the public web root (IP rule: no source published; KSR-26 seal OMEGA-000001656 was DENIED). Moved, not deleted.

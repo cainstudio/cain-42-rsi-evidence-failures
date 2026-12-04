@@ -1,0 +1,299 @@
+{
+ "baseline_pilot": {
+  "mean": 0.276042,
+  "worlds": [
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.229167,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.416667,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.208333,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.25,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.354167,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.1875,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.395833,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.166667,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   }
+  ]
+ },
+ "generations": [
+  {
+   "gen": 1,
+   "code": "def mine(dev_targets, prims, lib, k):\n    items = [np.asarray(x, dtype=np.uint8) for x in list(prims) + list(lib)]\n    item_keys = set(x.tobytes() for x in items)\n    # depth-2 products (valid proposals must be reachable this way)\n    P = {}\n    for x in items:\n        for y in items:\n            z = then(x, y)\n            kb = z.tobytes()\n            if kb not in P:\n                P[kb] = z\n    closure = set(item_keys) | set(P.keys())\n    targets = [np.asarray(t, dtype=np.uint8) for t in dev_targets]\n    unsolved = [i for i, t in enumerate(targets) if t.tobytes() not in closure]\n    use = unsolved if unsolved else list(range(len(targets)))\n    invs = [inv(x) for x in items]\n    cover = {}\n    order = {}\n    for ti in use:\n        t = targets[ti]\n        for iv in invs:\n            # t = then(x, c)  -> x = then(t, inv(c))\n            x = then(t, iv)\n            kb = x.tobytes()\n            if kb in P and kb not in item_keys:\n                cover.setdefault(kb, set()).add(ti)\n                order.setdefault(kb, len(order))\n            # t = then(a, y) -> y = then(inv(a), t)\n            y = then(iv, t)\n            kb = y.tobytes()\n            if kb in P and kb not in item_keys:\n                cover.setdefault(kb, set()).add(ti)\n                order.setdefault(kb, len(order))\n    chosen = []\n    chosen_keys = set()\n    uncovered = set(use)\n    keys = list(cover.keys())\n    while len(chosen) < k and keys:\n        best = None\n        bs = None\n        for kb in keys:\n            if kb in chosen_keys:\n                continue\n            gain = len(cover[kb] & uncovered)\n            s = (gain, len(cover[kb]), -order[kb])\n            if bs is None or s > bs:\n                bs = s\n                best = kb\n        if best is None:\n            break\n        chosen_keys.add(best)\n        chosen.append(P[best].copy())\n        uncovered -= cover[best]\n        if not uncovered:\n            # continue by total count only (gain will be 0, ties by total)\n            pass\n    # fill with other products if needed\n    if len(chosen) < k:\n        for kb, z in P.items():\n            if len(chosen) >= k:\n                break\n            if kb in item_keys or kb in chosen_keys:\n                continue\n            chosen_keys.add(kb)\n            chosen.append(z.copy())\n    return chosen[:k]",
+   "guard_ok": true,
+   "guard": [],
+   "pilot": {
+    "mean": 0.414062,
+    "worlds": [
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.416667,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.666667,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.270833,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.458333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.354167,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.4375,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.375,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     }
+    ]
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "stop_reason": "end_turn",
+     "cost_usd": 0.020468,
+     "guard_ok": true,
+     "guard": [],
+     "code_sha256": "cb52c9c87e27bf3b210a16e644e5500a219073ecc5a6b6fd6e6b8bbb328253cc"
+    }
+   ]
+  },
+  {
+   "gen": 2,
+   "code": "def mine(dev_targets, prims, lib, k):\n    items = [np.asarray(x, dtype=np.uint8) for x in list(prims) + list(lib)]\n    item_keys = set(x.tobytes() for x in items)\n    P = {}\n    for x in items:\n        for y in items:\n            z = then(x, y)\n            kb = z.tobytes()\n            if kb not in P:\n                P[kb] = z\n    closure = set(item_keys) | set(P.keys())\n    targets = [np.asarray(t, dtype=np.uint8) for t in dev_targets]\n    w = {}\n    for i, t in enumerate(targets):\n        w[i] = 1 if t.tobytes() in closure else 3\n    invs = [inv(x) for x in items]\n    cover = {}\n    order = {}\n    for ti, t in enumerate(targets):\n        for iv in invs:\n            x = then(t, iv)\n            kb = x.tobytes()\n            if kb in P and kb not in item_keys:\n                cover.setdefault(kb, set()).add(ti)\n                order.setdefault(kb, len(order))\n            y = then(iv, t)\n            kb = y.tobytes()\n            if kb in P and kb not in item_keys:\n                cover.setdefault(kb, set()).add(ti)\n                order.setdefault(kb, len(order))\n    chosen = []\n    chosen_keys = set()\n    uncovered = set(range(len(targets)))\n    keys = list(cover.keys())\n    tot = {kb: sum(w[i] for i in cover[kb]) for kb in keys}\n    while len(chosen) < k and keys:\n        best = None\n        bs = None\n        for kb in keys:\n            if kb in chosen_keys:\n                continue\n            gain = sum(w[i] for i in cover[kb] if i in uncovered)\n            s = (gain, tot[kb], -order[kb])\n            if bs is None or s > bs:\n                bs = s\n                best = kb\n        if best is None:\n            break\n        chosen_keys.add(best)\n        chosen.append(P[best].copy())\n        uncovered -= cover[best]\n    if len(chosen) < k:\n        np_ = len(prims)\n        pr = items[:np_]\n        for x in pr:\n            for y in pr:\n                if len(chosen) >= k:\n                    break\n                z = then(x, y)\n                kb = z.tobytes()\n                if kb in item_keys or kb in chosen_keys:\n                    continue\n                chosen_keys.add(kb)\n                chosen.append(z.copy())\n        for kb, z in P.items():\n            if len(chosen) >= k:\n                break\n            if kb in item_keys or kb in chosen_keys:\n                continue\n            chosen_keys.add(kb)\n            chosen.append(z.copy())\n    return chosen[:k]",
+   "guard_ok": true,
+   "guard": [],
+   "pilot": {
+    "mean": 0.411458,
+    "worlds": [
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.4375,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.666667,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.291667,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.291667,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.395833,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.5,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.375,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     }
+    ]
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "stop_reason": "end_turn",
+     "cost_usd": 0.022802,
+     "guard_ok": true,
+     "guard": [],
+     "code_sha256": "88e8f0109e73db2481fe049ddfe4fe2205ed96571e1d7f29eda7e46f2428aade"
+    }
+   ]
+  },
+  {
+   "gen": 3,
+   "code": "def mine(dev_targets, prims, lib, k):\n    items = [np.asarray(x, dtype=np.uint8) for x in list(prims) + list(lib)]\n    npr = len(prims)\n    item_keys = set(x.tobytes() for x in items)\n    P = {}\n    primprod = set()\n    for i, x in enumerate(items):\n        for j, y in enumerate(items):\n            z = then(x, y)\n            kb = z.tobytes()\n            if kb not in P:\n                P[kb] = z\n            if i < npr and j < npr:\n                primprod.add(kb)\n    closure = set(item_keys) | set(P.keys())\n    targets = [np.asarray(t, dtype=np.uint8) for t in dev_targets]\n    w = {}\n    for i, t in enumerate(targets):\n        w[i] = 1 if t.tobytes() in closure else 4\n    invs = [inv(x) for x in items]\n    cover = {}\n    order = {}\n    for ti, t in enumerate(targets):\n        for iv in invs:\n            for z in (then(t, iv), then(iv, t)):\n                kb = z.tobytes()\n                if kb in P and kb not in item_keys:\n                    cover.setdefault(kb, set()).add(ti)\n                    order.setdefault(kb, len(order))\n    keys = list(cover.keys())\n    tot = {kb: sum(w[i] for i in cover[kb]) for kb in keys}\n    bonus = {kb: (1 if kb in primprod else 0) for kb in keys}\n    chosen = []\n    chosen_keys = set()\n    uncovered = set(range(len(targets)))\n    while len(chosen) < k and keys:\n        best = None\n        bs = None\n        for kb in keys:\n            if kb in chosen_keys:\n                continue\n            gain = sum(w[i] for i in cover[kb] if i in uncovered)\n            s = (gain, bonus[kb], tot[kb], -order[kb])\n            if bs is None or s > bs:\n                bs = s\n                best = kb\n        if best is None:\n            break\n        chosen_keys.add(best)\n        chosen.append(P[best].copy())\n        uncovered -= cover[best]\n    if len(chosen) < k:\n        pr = items[:npr]\n        for x in pr:\n            for y in pr:\n                if len(chosen) >= k:\n                    break\n                z = then(x, y)\n                kb = z.tobytes()\n                if kb in item_keys or kb in chosen_keys:\n                    continue\n                chosen_keys.add(kb)\n                chosen.append(z.copy())\n        for kb, z in P.items():\n            if len(chosen) >= k:\n                break\n            if kb in item_keys or kb in chosen_keys:\n                continue\n            chosen_keys.add(kb)\n            chosen.append(z.copy())\n    return chosen[:k]",
+   "guard_ok": true,
+   "guard": [],
+   "pilot": {
+    "mean": 0.4375,
+    "worlds": [
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.4375,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.75,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.3125,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.291667,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.416667,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.479167,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.458333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.354167,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     }
+    ]
+   },
+   "attempts": [
+    {
+     "attempt": 0,
+     "stop_reason": "end_turn",
+     "cost_usd": 0.028104,
+     "guard_ok": true,
+     "guard": [],
+     "code_sha256": "3b4132675233116bc5c91b278d19c9aa21f943a5f27168f828547fb826e2cc32"
+    }
+   ]
+  }
+ ],
+ "final_gen": 3,
+ "selection_rule": "max pilot dev hold-out mean; ties -> later gen",
+ "api_spent_usd": 0.071374
+}

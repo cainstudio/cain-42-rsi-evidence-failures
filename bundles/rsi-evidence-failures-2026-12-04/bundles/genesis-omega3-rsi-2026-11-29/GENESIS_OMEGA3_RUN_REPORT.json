@@ -1,0 +1,3482 @@
+{
+  "schema": "cain42.genesis_omega3.run_report.v1",
+  "study": "GENESIS-OMEGA3",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+  "generated_at": "2026-11-29T23:49:23Z",
+  "wall_seconds": 128.65,
+  "verdict": "NOT_SUPPORTED",
+  "salt_commitment_sha256": "3c27c3a288a370b015d9cc394cf1a394f5395a9c8c2f25759e98bb5eb9cf0222",
+  "models_used": [
+    "claude-sonnet-5-5",
+    "claude-haiku-5-5"
+  ],
+  "anthropic_usage_summary": {
+    "calls": 18,
+    "input_tokens": 70716,
+    "output_tokens": 19800,
+    "conservative_spent_usd": 0.282786,
+    "reference_spent_usd": 0.124388,
+    "working_budget_usd": 8.0,
+    "hard_ceiling_usd": 10.0,
+    "reserve_usd": 2.0,
+    "remaining_working_usd": 7.717214,
+    "remaining_hard_usd": 9.717214,
+    "per_experiment_usd": {
+      "GEN-A-D-ANTHROPIC": 0.093722,
+      "GEN-D-HYBRID": 0.094932,
+      "GEN-C-G2": 0.094132
+    },
+    "chain_head": "9fb4b9a9aa9b7d51709382dc2b582e2baf562c44c9c1d78cdb6b0c36c5b24e00",
+    "integrity_ok": true
+  },
+  "anthropic_calls": [
+    {
+      "proposal_index": 1,
+      "mode": "ANTHROPIC",
+      "model": "claude-sonnet-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 3865,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.028095,
+      "reference_cost_usd": 0.01873,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "proposal_index": 2,
+      "mode": "ANTHROPIC",
+      "model": "claude-sonnet-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 3872,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.028116,
+      "reference_cost_usd": 0.018744,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "proposal_index": 3,
+      "mode": "ANTHROPIC",
+      "model": "claude-haiku-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 3886,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.009386,
+      "reference_cost_usd": 0.0009386,
+      "response_sha256": "77a145e7ec6eeb1e3bb6ff7afbed9fd07e44d0dda2843b73f62ceb0a85b9b132"
+    },
+    {
+      "proposal_index": 4,
+      "mode": "ANTHROPIC",
+      "model": "claude-haiku-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 3880,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.00938,
+      "reference_cost_usd": 0.000938,
+      "response_sha256": "53b2b9ada1bfe10d1fdf3a0b19e4430d3a85ab587eeda0bdbc17ae0d06744e23"
+    },
+    {
+      "proposal_index": 5,
+      "mode": "ANTHROPIC",
+      "model": "claude-haiku-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 3873,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.009373,
+      "reference_cost_usd": 0.0009373,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "proposal_index": 6,
+      "mode": "ANTHROPIC",
+      "model": "claude-haiku-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 3872,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.009372,
+      "reference_cost_usd": 0.0009372,
+      "response_sha256": "189f4b416192004903098f20b4d94e74b41bf08cfa7b9be9a4a491d7e4369227"
+    },
+    {
+      "proposal_index": 1,
+      "mode": "HYBRID",
+      "model": "claude-sonnet-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 3986,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.028458,
+      "reference_cost_usd": 0.018972,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "proposal_index": 2,
+      "mode": "HYBRID",
+      "model": "claude-sonnet-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 3993,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.028479,
+      "reference_cost_usd": 0.018986,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "proposal_index": 3,
+      "mode": "HYBRID",
+      "model": "claude-haiku-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 4007,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.009507,
+      "reference_cost_usd": 0.0009507,
+      "response_sha256": "54c080ba9e9a05308c06c1d1f9f24429f07e1c7a4b4ee457bea51799c5747923"
+    },
+    {
+      "proposal_index": 4,
+      "mode": "HYBRID",
+      "model": "claude-haiku-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 4001,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.009501,
+      "reference_cost_usd": 0.0009501,
+      "response_sha256": "9329f6f6ec0a07f819c2669923152c488f9780ff5fba7ff505cec0eca76a131d"
+    },
+    {
+      "proposal_index": 5,
+      "mode": "HYBRID",
+      "model": "claude-haiku-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 3994,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.009494,
+      "reference_cost_usd": 0.0009494,
+      "response_sha256": "165b256344c087598edaf3994f277aba9515fbb7853be4a44bf9b5b79b0cd95c"
+    },
+    {
+      "proposal_index": 6,
+      "mode": "HYBRID",
+      "model": "claude-haiku-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 3993,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.009493,
+      "reference_cost_usd": 0.0009493,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "proposal_index": 1,
+      "mode": "GEN2",
+      "model": "claude-sonnet-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 3906,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.028218,
+      "reference_cost_usd": 0.018812,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "proposal_index": 2,
+      "mode": "GEN2",
+      "model": "claude-sonnet-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 3913,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.028239,
+      "reference_cost_usd": 0.018826,
+      "response_sha256": "3d1b3f3aa84452060c507c206263b2bf08f2c17dfeb922f3915a6182abf11d83"
+    },
+    {
+      "proposal_index": 3,
+      "mode": "GEN2",
+      "model": "claude-haiku-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 3927,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.009427,
+      "reference_cost_usd": 0.0009427,
+      "response_sha256": "a0fa8386aca2c502182cf72869e47f54f91d772ad4b5630831e2d780d5558cf4"
+    },
+    {
+      "proposal_index": 4,
+      "mode": "GEN2",
+      "model": "claude-haiku-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 3921,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.009421,
+      "reference_cost_usd": 0.0009421,
+      "response_sha256": "8d0c8d3ea6ad0ee6768306c03fd4dd1633f751a0aa48c5e2d24978afae14fb5c"
+    },
+    {
+      "proposal_index": 5,
+      "mode": "GEN2",
+      "model": "claude-haiku-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 3914,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.009414,
+      "reference_cost_usd": 0.0009414,
+      "response_sha256": "0b46005e97c00dd49581bc3eb2575c4f28c3111cbfd852c73c5167d0110ef9e7"
+    },
+    {
+      "proposal_index": 6,
+      "mode": "GEN2",
+      "model": "claude-haiku-5-5",
+      "valid_parse": false,
+      "hypothesis": "",
+      "input_tokens": 3913,
+      "output_tokens": 1100,
+      "conservative_cost_usd": 0.009413,
+      "reference_cost_usd": 0.0009413,
+      "response_sha256": "8a8a9993a0d49db1bf4225b9d06180051654ae61b44c979915902f721d138089"
+    }
+  ],
+  "dev_screening": {
+    "EVO": [
+      {
+        "name": "EVO_cand_2",
+        "dev_solved": 6,
+        "dev_total": 32,
+        "dev_rate": 0.1875,
+        "mean_evals": 48.44
+      },
+      {
+        "name": "EVO_cand_1",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.66
+      },
+      {
+        "name": "EVO_cand_3",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.66
+      },
+      {
+        "name": "EVO_cand_4",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.66
+      },
+      {
+        "name": "EVO_cand_5",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.66
+      },
+      {
+        "name": "EVO_cand_0",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.94
+      }
+    ],
+    "HYP": [
+      {
+        "name": "HYP_deep_residual",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.22
+      },
+      {
+        "name": "HYP_partial_beam6_mem",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.31
+      },
+      {
+        "name": "HYP_partial_beam4",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.41
+      },
+      {
+        "name": "HYP_memory_only",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.41
+      },
+      {
+        "name": "HYP_group_balanced",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 49.25
+      },
+      {
+        "name": "HYP_cond_window_focus",
+        "dev_solved": 4,
+        "dev_total": 32,
+        "dev_rate": 0.125,
+        "mean_evals": 49.31
+      }
+    ],
+    "SYNTH": [
+      {
+        "name": "SYNTH_cand_2",
+        "dev_solved": 9,
+        "dev_total": 32,
+        "dev_rate": 0.2812,
+        "mean_evals": 43.72
+      },
+      {
+        "name": "SYNTH_cand_4",
+        "dev_solved": 9,
+        "dev_total": 32,
+        "dev_rate": 0.2812,
+        "mean_evals": 43.72
+      },
+      {
+        "name": "SYNTH_cand_3",
+        "dev_solved": 8,
+        "dev_total": 32,
+        "dev_rate": 0.25,
+        "mean_evals": 43.94
+      },
+      {
+        "name": "SYNTH_cand_5",
+        "dev_solved": 8,
+        "dev_total": 32,
+        "dev_rate": 0.25,
+        "mean_evals": 43.94
+      },
+      {
+        "name": "SYNTH_cand_1",
+        "dev_solved": 8,
+        "dev_total": 32,
+        "dev_rate": 0.25,
+        "mean_evals": 44.38
+      },
+      {
+        "name": "SYNTH_cand_0",
+        "dev_solved": 7,
+        "dev_total": 32,
+        "dev_rate": 0.2188,
+        "mean_evals": 44.62
+      }
+    ],
+    "FAIL": [
+      {
+        "name": "FAIL_cand_1",
+        "dev_solved": 8,
+        "dev_total": 32,
+        "dev_rate": 0.25,
+        "mean_evals": 43.41
+      },
+      {
+        "name": "FAIL_cand_3",
+        "dev_solved": 7,
+        "dev_total": 32,
+        "dev_rate": 0.2188,
+        "mean_evals": 44.09
+      },
+      {
+        "name": "FAIL_cand_4",
+        "dev_solved": 7,
+        "dev_total": 32,
+        "dev_rate": 0.2188,
+        "mean_evals": 44.09
+      },
+      {
+        "name": "FAIL_cand_5",
+        "dev_solved": 7,
+        "dev_total": 32,
+        "dev_rate": 0.2188,
+        "mean_evals": 44.09
+      },
+      {
+        "name": "FAIL_cand_2",
+        "dev_solved": 7,
+        "dev_total": 32,
+        "dev_rate": 0.2188,
+        "mean_evals": 44.41
+      },
+      {
+        "name": "FAIL_cand_0",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 45.38
+      }
+    ],
+    "ANTHROPIC": [
+      {
+        "name": "ANTHROPIC_c1_PARSE_FAIL",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.56
+      },
+      {
+        "name": "ANTHROPIC_c2_PARSE_FAIL",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.56
+      },
+      {
+        "name": "ANTHROPIC_c3_PARSE_FAIL",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.56
+      },
+      {
+        "name": "ANTHROPIC_c4_PARSE_FAIL",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.56
+      },
+      {
+        "name": "ANTHROPIC_c5_PARSE_FAIL",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.56
+      },
+      {
+        "name": "ANTHROPIC_c6_PARSE_FAIL",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.56
+      }
+    ],
+    "HYBRID": [
+      {
+        "name": "HYBRID_c1_PARSE_FAIL",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.56
+      },
+      {
+        "name": "HYBRID_c2_PARSE_FAIL",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.56
+      },
+      {
+        "name": "HYBRID_c3_PARSE_FAIL",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.56
+      },
+      {
+        "name": "HYBRID_c4_PARSE_FAIL",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.56
+      },
+      {
+        "name": "HYBRID_c5_PARSE_FAIL",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.56
+      },
+      {
+        "name": "HYBRID_c6_PARSE_FAIL",
+        "dev_solved": 5,
+        "dev_total": 32,
+        "dev_rate": 0.1562,
+        "mean_evals": 48.56
+      }
+    ]
+  },
+  "g2_dev_screening": [
+    {
+      "name": "GEN2_c1_PARSE_FAIL",
+      "dev_solved": 5,
+      "dev_total": 32,
+      "dev_rate": 0.1562,
+      "mean_evals": 48.56
+    },
+    {
+      "name": "GEN2_c2_PARSE_FAIL",
+      "dev_solved": 5,
+      "dev_total": 32,
+      "dev_rate": 0.1562,
+      "mean_evals": 48.56
+    },
+    {
+      "name": "GEN2_c3_PARSE_FAIL",
+      "dev_solved": 5,
+      "dev_total": 32,
+      "dev_rate": 0.1562,
+      "mean_evals": 48.56
+    },
+    {
+      "name": "GEN2_c4_PARSE_FAIL",
+      "dev_solved": 5,
+      "dev_total": 32,
+      "dev_rate": 0.1562,
+      "mean_evals": 48.56
+    },
+    {
+      "name": "GEN2_c5_PARSE_FAIL",
+      "dev_solved": 5,
+      "dev_total": 32,
+      "dev_rate": 0.1562,
+      "mean_evals": 48.56
+    },
+    {
+      "name": "GEN2_c6_PARSE_FAIL",
+      "dev_solved": 5,
+      "dev_total": 32,
+      "dev_rate": 0.1562,
+      "mean_evals": 48.56
+    }
+  ],
+  "selected_specs": {
+    "G0": {
+      "name": "G0_baseline_improver",
+      "generation": 0,
+      "signature_router": {
+        "bounded_mod": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "monotone_sorted": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "monotone_desc": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "clamped_nonneg": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "abs_nonneg": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "saturated_cap": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "first_preserved_window": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "sign_flip_or_rev": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "parity_or_local": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "general": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ]
+      },
+      "composition_priors": [
+        [
+          "win_sum2",
+          "add1"
+        ],
+        [
+          "diff_adj",
+          "abs"
+        ],
+        [
+          "even_double",
+          "add1"
+        ],
+        [
+          "sort_asc",
+          "diff_adj"
+        ]
+      ],
+      "stage_allocation": [
+        0.3,
+        0.5,
+        0.15,
+        0.05
+      ],
+      "beam_width": 2,
+      "use_partial_scoring": false,
+      "use_verified_memory": false
+    },
+    "EVO": {
+      "name": "EVO_cand_2",
+      "generation": 1,
+      "signature_router": {
+        "bounded_mod": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "monotone_sorted": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "monotone_desc": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "clamped_nonneg": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "abs_nonneg": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "saturated_cap": [
+          "rev",
+          "sort_asc",
+          "rot_right1",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "first_preserved_window": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "sign_flip_or_rev": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "parity_or_local": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "odd_inc",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "general": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ]
+      },
+      "composition_priors": [
+        [
+          "win_sum2",
+          "add1"
+        ],
+        [
+          "diff_adj",
+          "abs"
+        ],
+        [
+          "even_double",
+          "add1"
+        ],
+        [
+          "sort_asc",
+          "diff_adj"
+        ],
+        [
+          "rot_left1",
+          "neg",
+          "win_max3"
+        ],
+        [
+          "clamp_cap10",
+          "add1",
+          "rev"
+        ],
+        [
+          "rev",
+          "win_max3"
+        ]
+      ],
+      "stage_allocation": [
+        0.3,
+        0.5,
+        0.15,
+        0.05
+      ],
+      "beam_width": 6,
+      "use_partial_scoring": false,
+      "use_verified_memory": true
+    },
+    "HYP": {
+      "name": "HYP_deep_residual",
+      "generation": 1,
+      "signature_router": {
+        "bounded_mod": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "monotone_sorted": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "monotone_desc": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "clamped_nonneg": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "abs_nonneg": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "saturated_cap": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "first_preserved_window": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "sign_flip_or_rev": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "parity_or_local": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "general": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ]
+      },
+      "composition_priors": [
+        [
+          "win_sum2",
+          "add1"
+        ],
+        [
+          "diff_adj",
+          "abs"
+        ],
+        [
+          "even_double",
+          "add1"
+        ],
+        [
+          "sort_asc",
+          "diff_adj"
+        ]
+      ],
+      "stage_allocation": [
+        0.1,
+        0.35,
+        0.25,
+        0.3
+      ],
+      "beam_width": 8,
+      "use_partial_scoring": true,
+      "use_verified_memory": true
+    },
+    "SYNTH": {
+      "name": "SYNTH_cand_2",
+      "generation": 1,
+      "signature_router": {
+        "bounded_mod": [
+          "win_sum2",
+          "mod5",
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "even_double"
+        ],
+        "monotone_sorted": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "monotone_desc": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "clamped_nonneg": [
+          "diff_adj",
+          "abs",
+          "clamp_pos",
+          "rev",
+          "sort_asc",
+          "add1",
+          "mul2",
+          "win_sum2",
+          "even_double"
+        ],
+        "abs_nonneg": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "saturated_cap": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "first_preserved_window": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "sign_flip_or_rev": [
+          "win_max3",
+          "diff_adj",
+          "win_sum2",
+          "add1",
+          "rev",
+          "sort_asc",
+          "abs",
+          "mul2",
+          "even_double"
+        ],
+        "parity_or_local": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "general": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ]
+      },
+      "composition_priors": [
+        [
+          "win_max3",
+          "diff_adj"
+        ],
+        [
+          "win_sum2",
+          "add1"
+        ],
+        [
+          "diff_adj",
+          "abs"
+        ],
+        [
+          "diff_adj",
+          "clamp_pos"
+        ],
+        [
+          "win_sum2",
+          "mod5"
+        ],
+        [
+          "win_sum2",
+          "add1"
+        ],
+        [
+          "diff_adj",
+          "abs"
+        ],
+        [
+          "even_double",
+          "add1"
+        ],
+        [
+          "sort_asc",
+          "diff_adj"
+        ]
+      ],
+      "stage_allocation": [
+        0.15,
+        0.4,
+        0.3,
+        0.15
+      ],
+      "beam_width": 8,
+      "use_partial_scoring": true,
+      "use_verified_memory": true
+    },
+    "FAIL": {
+      "name": "FAIL_cand_1",
+      "generation": 1,
+      "signature_router": {
+        "bounded_mod": [
+          "add1",
+          "add3",
+          "sub2",
+          "mul2",
+          "mul3",
+          "mod5",
+          "mod7",
+          "abs",
+          "neg",
+          "sq"
+        ],
+        "monotone_sorted": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "monotone_desc": [
+          "rev",
+          "sort_asc",
+          "sort_desc",
+          "rot_left1",
+          "rot_right1",
+          "clamp_pos",
+          "clamp_cap10",
+          "even_double",
+          "odd_inc",
+          "pos_inc_neg_zero"
+        ],
+        "clamped_nonneg": [
+          "clamp_pos",
+          "clamp_cap10",
+          "even_double",
+          "odd_inc",
+          "pos_inc_neg_zero",
+          "alt_sign",
+          "diff_adj",
+          "cumsum",
+          "win_max3",
+          "win_min3"
+        ],
+        "abs_nonneg": [
+          "abs",
+          "diff_adj",
+          "rev",
+          "win_max3",
+          "add1",
+          "mod5"
+        ],
+        "saturated_cap": [
+          "clamp_pos",
+          "clamp_cap10",
+          "even_double",
+          "odd_inc",
+          "pos_inc_neg_zero",
+          "alt_sign",
+          "diff_adj",
+          "rev"
+        ],
+        "first_preserved_window": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "sign_flip_or_rev": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "parity_or_local": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "general": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ]
+      },
+      "composition_priors": [
+        [
+          "win_sum2",
+          "add1"
+        ],
+        [
+          "diff_adj",
+          "abs"
+        ],
+        [
+          "even_double",
+          "add1"
+        ],
+        [
+          "sort_asc",
+          "diff_adj"
+        ]
+      ],
+      "stage_allocation": [
+        0.15,
+        0.45,
+        0.2,
+        0.2
+      ],
+      "beam_width": 5,
+      "use_partial_scoring": true,
+      "use_verified_memory": true
+    },
+    "ANTHROPIC": {
+      "name": "ANTHROPIC_c1_PARSE_FAIL",
+      "generation": 0,
+      "signature_router": {
+        "bounded_mod": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "monotone_sorted": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "monotone_desc": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "clamped_nonneg": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "abs_nonneg": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "saturated_cap": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "first_preserved_window": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "sign_flip_or_rev": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "parity_or_local": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "general": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ]
+      },
+      "composition_priors": [
+        [
+          "win_sum2",
+          "add1"
+        ],
+        [
+          "diff_adj",
+          "abs"
+        ],
+        [
+          "even_double",
+          "add1"
+        ],
+        [
+          "sort_asc",
+          "diff_adj"
+        ]
+      ],
+      "stage_allocation": [
+        0.3,
+        0.5,
+        0.15,
+        0.05
+      ],
+      "beam_width": 2,
+      "use_partial_scoring": false,
+      "use_verified_memory": false
+    },
+    "HYBRID": {
+      "name": "HYBRID_c1_PARSE_FAIL",
+      "generation": 0,
+      "signature_router": {
+        "bounded_mod": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "monotone_sorted": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "monotone_desc": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "clamped_nonneg": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "abs_nonneg": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "saturated_cap": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "first_preserved_window": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "sign_flip_or_rev": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "parity_or_local": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "general": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ]
+      },
+      "composition_priors": [
+        [
+          "win_sum2",
+          "add1"
+        ],
+        [
+          "diff_adj",
+          "abs"
+        ],
+        [
+          "even_double",
+          "add1"
+        ],
+        [
+          "sort_asc",
+          "diff_adj"
+        ]
+      ],
+      "stage_allocation": [
+        0.3,
+        0.5,
+        0.15,
+        0.05
+      ],
+      "beam_width": 2,
+      "use_partial_scoring": false,
+      "use_verified_memory": false
+    },
+    "G1": {
+      "name": "G1_improver",
+      "generation": 1,
+      "signature_router": {
+        "bounded_mod": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "monotone_sorted": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "monotone_desc": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "clamped_nonneg": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "abs_nonneg": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "saturated_cap": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "first_preserved_window": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "sign_flip_or_rev": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "parity_or_local": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "general": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ]
+      },
+      "composition_priors": [
+        [
+          "win_sum2",
+          "add1"
+        ],
+        [
+          "diff_adj",
+          "abs"
+        ],
+        [
+          "even_double",
+          "add1"
+        ],
+        [
+          "sort_asc",
+          "diff_adj"
+        ]
+      ],
+      "stage_allocation": [
+        0.3,
+        0.5,
+        0.15,
+        0.05
+      ],
+      "beam_width": 2,
+      "use_partial_scoring": false,
+      "use_verified_memory": false
+    },
+    "G2": {
+      "name": "G2_improver",
+      "generation": 2,
+      "signature_router": {
+        "bounded_mod": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "monotone_sorted": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "monotone_desc": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "clamped_nonneg": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "abs_nonneg": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "saturated_cap": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "first_preserved_window": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "sign_flip_or_rev": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "parity_or_local": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ],
+        "general": [
+          "rev",
+          "sort_asc",
+          "abs",
+          "add1",
+          "mul2",
+          "diff_adj",
+          "win_sum2",
+          "even_double"
+        ]
+      },
+      "composition_priors": [
+        [
+          "win_sum2",
+          "add1"
+        ],
+        [
+          "diff_adj",
+          "abs"
+        ],
+        [
+          "even_double",
+          "add1"
+        ],
+        [
+          "sort_asc",
+          "diff_adj"
+        ]
+      ],
+      "stage_allocation": [
+        0.3,
+        0.5,
+        0.15,
+        0.05
+      ],
+      "beam_width": 2,
+      "use_partial_scoring": false,
+      "use_verified_memory": false
+    }
+  },
+  "sealed_in_family": {
+    "G0": {
+      "by_salt": {
+        "salt1": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.56,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 372
+            }
+          }
+        },
+        "salt2": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.56,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 372
+            }
+          }
+        },
+        "salt3": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.56,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 372
+            }
+          }
+        }
+      },
+      "pooled_solved": 15,
+      "pooled_total": 96,
+      "mean_evals": 48.56,
+      "pooled_rate": 0.1562
+    },
+    "EVO": {
+      "by_salt": {
+        "salt1": {
+          "solved": 6,
+          "total": 32,
+          "rate": 0.1875,
+          "mean_evals": 48.47,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 2,
+              "total": 8,
+              "evals": 388
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 376
+            }
+          }
+        },
+        "salt2": {
+          "solved": 6,
+          "total": 32,
+          "rate": 0.1875,
+          "mean_evals": 48.47,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 2,
+              "total": 8,
+              "evals": 388
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 376
+            }
+          }
+        },
+        "salt3": {
+          "solved": 6,
+          "total": 32,
+          "rate": 0.1875,
+          "mean_evals": 47.09,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 2,
+              "total": 8,
+              "evals": 344
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 376
+            }
+          }
+        }
+      },
+      "pooled_solved": 18,
+      "pooled_total": 96,
+      "mean_evals": 48.01,
+      "pooled_rate": 0.1875
+    },
+    "HYP": {
+      "by_salt": {
+        "salt1": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.25,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 362
+            }
+          }
+        },
+        "salt2": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.25,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 362
+            }
+          }
+        },
+        "salt3": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.25,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 362
+            }
+          }
+        }
+      },
+      "pooled_solved": 15,
+      "pooled_total": 96,
+      "mean_evals": 48.25,
+      "pooled_rate": 0.1562
+    },
+    "SYNTH": {
+      "by_salt": {
+        "salt1": {
+          "solved": 9,
+          "total": 32,
+          "rate": 0.2812,
+          "mean_evals": 43.75,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 5,
+              "total": 8,
+              "evals": 183
+            },
+            "F3_COND_BRANCH": {
+              "solved": 2,
+              "total": 8,
+              "evals": 389
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 380
+            }
+          }
+        },
+        "salt2": {
+          "solved": 9,
+          "total": 32,
+          "rate": 0.2812,
+          "mean_evals": 44.06,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 5,
+              "total": 8,
+              "evals": 183
+            },
+            "F3_COND_BRANCH": {
+              "solved": 2,
+              "total": 8,
+              "evals": 389
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 390
+            }
+          }
+        },
+        "salt3": {
+          "solved": 9,
+          "total": 32,
+          "rate": 0.2812,
+          "mean_evals": 43.75,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 5,
+              "total": 8,
+              "evals": 183
+            },
+            "F3_COND_BRANCH": {
+              "solved": 2,
+              "total": 8,
+              "evals": 379
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 390
+            }
+          }
+        }
+      },
+      "pooled_solved": 27,
+      "pooled_total": 96,
+      "mean_evals": 43.85,
+      "pooled_rate": 0.2812
+    },
+    "FAIL": {
+      "by_salt": {
+        "salt1": {
+          "solved": 8,
+          "total": 32,
+          "rate": 0.25,
+          "mean_evals": 43.06,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 3,
+              "total": 8,
+              "evals": 251
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 3,
+              "total": 8,
+              "evals": 340
+            }
+          }
+        },
+        "salt2": {
+          "solved": 8,
+          "total": 32,
+          "rate": 0.25,
+          "mean_evals": 44.47,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 3,
+              "total": 8,
+              "evals": 296
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 3,
+              "total": 8,
+              "evals": 340
+            }
+          }
+        },
+        "salt3": {
+          "solved": 8,
+          "total": 32,
+          "rate": 0.25,
+          "mean_evals": 44.84,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 3,
+              "total": 8,
+              "evals": 308
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 3,
+              "total": 8,
+              "evals": 340
+            }
+          }
+        }
+      },
+      "pooled_solved": 24,
+      "pooled_total": 96,
+      "mean_evals": 44.12,
+      "pooled_rate": 0.25
+    },
+    "ANTHROPIC": {
+      "by_salt": {
+        "salt1": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.56,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 372
+            }
+          }
+        },
+        "salt2": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.56,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 372
+            }
+          }
+        },
+        "salt3": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.56,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 372
+            }
+          }
+        }
+      },
+      "pooled_solved": 15,
+      "pooled_total": 96,
+      "mean_evals": 48.56,
+      "pooled_rate": 0.1562
+    },
+    "HYBRID": {
+      "by_salt": {
+        "salt1": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.56,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 372
+            }
+          }
+        },
+        "salt2": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.56,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 372
+            }
+          }
+        },
+        "salt3": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.56,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 372
+            }
+          }
+        }
+      },
+      "pooled_solved": 15,
+      "pooled_total": 96,
+      "mean_evals": 48.56,
+      "pooled_rate": 0.1562
+    },
+    "G1": {
+      "by_salt": {
+        "salt1": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.56,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 372
+            }
+          }
+        },
+        "salt2": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.56,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 372
+            }
+          }
+        },
+        "salt3": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.56,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 372
+            }
+          }
+        }
+      },
+      "pooled_solved": 15,
+      "pooled_total": 96,
+      "mean_evals": 48.56,
+      "pooled_rate": 0.1562
+    },
+    "G2": {
+      "by_salt": {
+        "salt1": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.56,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 372
+            }
+          }
+        },
+        "salt2": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.56,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 372
+            }
+          }
+        },
+        "salt3": {
+          "solved": 5,
+          "total": 32,
+          "rate": 0.1562,
+          "mean_evals": 48.56,
+          "by_family": {
+            "F1_LINEAR_MOD": {
+              "solved": 0,
+              "total": 8,
+              "evals": 448
+            },
+            "F2_WINDOW_STAT": {
+              "solved": 2,
+              "total": 8,
+              "evals": 339
+            },
+            "F3_COND_BRANCH": {
+              "solved": 1,
+              "total": 8,
+              "evals": 395
+            },
+            "F4_COMPOSED_PIPE": {
+              "solved": 2,
+              "total": 8,
+              "evals": 372
+            }
+          }
+        }
+      },
+      "pooled_solved": 15,
+      "pooled_total": 96,
+      "mean_evals": 48.56,
+      "pooled_rate": 0.1562
+    }
+  },
+  "sealed_unseen": {
+    "G0": {
+      "by_salt": {
+        "salt1": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        },
+        "salt2": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        },
+        "salt3": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        }
+      },
+      "pooled_solved": 3,
+      "pooled_total": 36,
+      "mean_evals": 51.5,
+      "pooled_rate": 0.0833
+    },
+    "EVO": {
+      "by_salt": {
+        "salt1": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        },
+        "salt2": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        },
+        "salt3": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        }
+      },
+      "pooled_solved": 3,
+      "pooled_total": 36,
+      "mean_evals": 51.5,
+      "pooled_rate": 0.0833
+    },
+    "HYP": {
+      "by_salt": {
+        "salt1": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        },
+        "salt2": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        },
+        "salt3": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        }
+      },
+      "pooled_solved": 3,
+      "pooled_total": 36,
+      "mean_evals": 51.5,
+      "pooled_rate": 0.0833
+    },
+    "SYNTH": {
+      "by_salt": {
+        "salt1": {
+          "solved": 2,
+          "total": 12,
+          "rate": 0.1667,
+          "mean_evals": 50.08,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 1,
+              "total": 6,
+              "evals": 318
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 283
+            }
+          }
+        },
+        "salt2": {
+          "solved": 2,
+          "total": 12,
+          "rate": 0.1667,
+          "mean_evals": 50.08,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 1,
+              "total": 6,
+              "evals": 318
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 283
+            }
+          }
+        },
+        "salt3": {
+          "solved": 2,
+          "total": 12,
+          "rate": 0.1667,
+          "mean_evals": 50.08,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 1,
+              "total": 6,
+              "evals": 318
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 283
+            }
+          }
+        }
+      },
+      "pooled_solved": 6,
+      "pooled_total": 36,
+      "mean_evals": 50.08,
+      "pooled_rate": 0.1667
+    },
+    "FAIL": {
+      "by_salt": {
+        "salt1": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        },
+        "salt2": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        },
+        "salt3": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        }
+      },
+      "pooled_solved": 3,
+      "pooled_total": 36,
+      "mean_evals": 51.5,
+      "pooled_rate": 0.0833
+    },
+    "ANTHROPIC": {
+      "by_salt": {
+        "salt1": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        },
+        "salt2": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        },
+        "salt3": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        }
+      },
+      "pooled_solved": 3,
+      "pooled_total": 36,
+      "mean_evals": 51.5,
+      "pooled_rate": 0.0833
+    },
+    "HYBRID": {
+      "by_salt": {
+        "salt1": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        },
+        "salt2": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        },
+        "salt3": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        }
+      },
+      "pooled_solved": 3,
+      "pooled_total": 36,
+      "mean_evals": 51.5,
+      "pooled_rate": 0.0833
+    },
+    "G1": {
+      "by_salt": {
+        "salt1": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        },
+        "salt2": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        },
+        "salt3": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        }
+      },
+      "pooled_solved": 3,
+      "pooled_total": 36,
+      "mean_evals": 51.5,
+      "pooled_rate": 0.0833
+    },
+    "G2": {
+      "by_salt": {
+        "salt1": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        },
+        "salt2": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        },
+        "salt3": {
+          "solved": 1,
+          "total": 12,
+          "rate": 0.0833,
+          "mean_evals": 51.5,
+          "by_family": {
+            "U1_RESIDUAL_DIFF": {
+              "solved": 0,
+              "total": 6,
+              "evals": 336
+            },
+            "U2_MULTI_SCALE": {
+              "solved": 1,
+              "total": 6,
+              "evals": 282
+            }
+          }
+        }
+      },
+      "pooled_solved": 3,
+      "pooled_total": 36,
+      "mean_evals": 51.5,
+      "pooled_rate": 0.0833
+    }
+  },
+  "hypotheses": {
+    "H_A_improver_quality": {
+      "verdict": "NOT_SUPPORTED",
+      "contrast": {
+        "a": "ANTHROPIC",
+        "b": "EVO",
+        "a_solved": 15,
+        "b_solved": 18,
+        "total": 96,
+        "a_rate": 0.1562,
+        "b_rate": 0.1875,
+        "a_only": 0,
+        "b_only": 3,
+        "discordant": 3,
+        "diff": -0.0312,
+        "p_two_sided": 0.25,
+        "ci95_bootstrap": [
+          -0.0729,
+          0.0
+        ],
+        "salts_positive": 0
+      },
+      "holm": {
+        "p": 0.25,
+        "holm_threshold": 0.0125,
+        "significant": false
+      }
+    },
+    "H_B_improver_on_improver": {
+      "verdict": "NOT_SUPPORTED",
+      "contrast": {
+        "a": "G1",
+        "b": "G0",
+        "a_solved": 15,
+        "b_solved": 15,
+        "total": 96,
+        "a_rate": 0.1562,
+        "b_rate": 0.1562,
+        "a_only": 0,
+        "b_only": 0,
+        "discordant": 0,
+        "diff": 0.0,
+        "p_two_sided": 1.0,
+        "ci95_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "salts_positive": 0
+      },
+      "holm": {
+        "p": 1.0,
+        "holm_threshold": 0.016667,
+        "significant": false
+      }
+    },
+    "H_C_multigen_g2_over_g1": {
+      "verdict": "NOT_SUPPORTED",
+      "contrast": {
+        "a": "G2",
+        "b": "G1",
+        "a_solved": 15,
+        "b_solved": 15,
+        "total": 96,
+        "a_rate": 0.1562,
+        "b_rate": 0.1562,
+        "a_only": 0,
+        "b_only": 0,
+        "discordant": 0,
+        "diff": 0.0,
+        "p_two_sided": 1.0,
+        "ci95_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "salts_positive": 0
+      },
+      "g2_vs_g0_contrast": {
+        "a": "G2",
+        "b": "G0",
+        "a_solved": 15,
+        "b_solved": 15,
+        "total": 96,
+        "a_rate": 0.1562,
+        "b_rate": 0.1562,
+        "a_only": 0,
+        "b_only": 0,
+        "discordant": 0,
+        "diff": 0.0,
+        "p_two_sided": 1.0,
+        "ci95_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "salts_positive": 0
+      },
+      "holm": {
+        "p": 1.0,
+        "holm_threshold": 0.025,
+        "significant": false
+      }
+    },
+    "H_D_strategy_competition": {
+      "verdict": "MEASURED_CONTROLLED",
+      "ranking_sealed_in": [
+        {
+          "strategy": "SYNTH",
+          "sealed_in_solved": 27,
+          "sealed_in_rate": 0.2812,
+          "sealed_unseen_solved": 6,
+          "sealed_unseen_rate": 0.1667,
+          "mean_evals": 43.85
+        },
+        {
+          "strategy": "FAIL",
+          "sealed_in_solved": 24,
+          "sealed_in_rate": 0.25,
+          "sealed_unseen_solved": 3,
+          "sealed_unseen_rate": 0.0833,
+          "mean_evals": 44.12
+        },
+        {
+          "strategy": "EVO",
+          "sealed_in_solved": 18,
+          "sealed_in_rate": 0.1875,
+          "sealed_unseen_solved": 3,
+          "sealed_unseen_rate": 0.0833,
+          "mean_evals": 48.01
+        },
+        {
+          "strategy": "HYP",
+          "sealed_in_solved": 15,
+          "sealed_in_rate": 0.1562,
+          "sealed_unseen_solved": 3,
+          "sealed_unseen_rate": 0.0833,
+          "mean_evals": 48.25
+        },
+        {
+          "strategy": "ANTHROPIC",
+          "sealed_in_solved": 15,
+          "sealed_in_rate": 0.1562,
+          "sealed_unseen_solved": 3,
+          "sealed_unseen_rate": 0.0833,
+          "mean_evals": 48.56
+        },
+        {
+          "strategy": "HYBRID",
+          "sealed_in_solved": 15,
+          "sealed_in_rate": 0.1562,
+          "sealed_unseen_solved": 3,
+          "sealed_unseen_rate": 0.0833,
+          "mean_evals": 48.56
+        }
+      ],
+      "hybrid_vs_evo": {
+        "a": "HYBRID",
+        "b": "EVO",
+        "a_solved": 15,
+        "b_solved": 18,
+        "total": 96,
+        "a_rate": 0.1562,
+        "b_rate": 0.1875,
+        "a_only": 0,
+        "b_only": 3,
+        "discordant": 3,
+        "diff": -0.0312,
+        "p_two_sided": 0.25,
+        "ci95_bootstrap": [
+          -0.0729,
+          0.0
+        ],
+        "salts_positive": 0
+      },
+      "anthropic_vs_fail": {
+        "a": "ANTHROPIC",
+        "b": "FAIL",
+        "a_solved": 15,
+        "b_solved": 24,
+        "total": 96,
+        "a_rate": 0.1562,
+        "b_rate": 0.25,
+        "a_only": 0,
+        "b_only": 9,
+        "discordant": 9,
+        "diff": -0.0938,
+        "p_two_sided": 0.00390625,
+        "ci95_bootstrap": [
+          -0.1562,
+          -0.0417
+        ],
+        "salts_positive": 0
+      },
+      "hybrid_vs_fail": {
+        "a": "HYBRID",
+        "b": "FAIL",
+        "a_solved": 15,
+        "b_solved": 24,
+        "total": 96,
+        "a_rate": 0.1562,
+        "b_rate": 0.25,
+        "a_only": 0,
+        "b_only": 9,
+        "discordant": 9,
+        "diff": -0.0938,
+        "p_two_sided": 0.00390625,
+        "ci95_bootstrap": [
+          -0.1562,
+          -0.0417
+        ],
+        "salts_positive": 0
+      }
+    },
+    "H_E_unseen_generalization": {
+      "verdict": "NOT_SUPPORTED",
+      "g1_vs_g0_unseen": {
+        "a": "G1",
+        "b": "G0",
+        "a_solved": 3,
+        "b_solved": 3,
+        "total": 36,
+        "a_rate": 0.0833,
+        "b_rate": 0.0833,
+        "a_only": 0,
+        "b_only": 0,
+        "discordant": 0,
+        "diff": 0.0,
+        "p_two_sided": 1.0,
+        "ci95_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "salts_positive": 0
+      },
+      "g2_vs_g0_unseen": {
+        "a": "G2",
+        "b": "G0",
+        "a_solved": 3,
+        "b_solved": 3,
+        "total": 36,
+        "a_rate": 0.0833,
+        "b_rate": 0.0833,
+        "a_only": 0,
+        "b_only": 0,
+        "discordant": 0,
+        "diff": 0.0,
+        "p_two_sided": 1.0,
+        "ci95_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "salts_positive": 0
+      },
+      "holm": {
+        "p": 1.0,
+        "holm_threshold": 0.05,
+        "significant": false
+      }
+    },
+    "H_F_retention": {
+      "verdict": "SUPPORTED",
+      "G0_to_G1": {
+        "base_solved": 15,
+        "next_solved": 15,
+        "retained": 15,
+        "newly_acquired": 0,
+        "lost": 0,
+        "retention_rate": 1.0,
+        "passed_95pct_gate": true
+      },
+      "G0_to_G2": {
+        "base_solved": 15,
+        "next_solved": 15,
+        "retained": 15,
+        "newly_acquired": 0,
+        "lost": 0,
+        "retention_rate": 1.0,
+        "passed_95pct_gate": true
+      },
+      "G1_to_G2": {
+        "base_solved": 15,
+        "next_solved": 15,
+        "retained": 15,
+        "newly_acquired": 0,
+        "lost": 0,
+        "retention_rate": 1.0,
+        "passed_95pct_gate": true
+      }
+    }
+  },
+  "external_review": "NOT_OBTAINED"
+}

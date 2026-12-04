@@ -1,0 +1,16 @@
+{
+  "schema": "cain42.genesis_omega3.manifest.v1",
+  "bundle": "genesis-omega3-rsi-2026-11-29",
+  "generated_at": "2026-11-29T23:49:23Z",
+  "merkle_root": "b89240c06b4f84a5a9f86a994ed8236a7d72539aaabf1a9c8ec22918241225a7",
+  "files": {
+    "GENESIS_OMEGA3_BUDGET_LEDGER.json": "8db45dcb0db2de77603c26a4102073cf8c7e04a7533b41be26713a131701f335",
+    "GENESIS_OMEGA3_PREREGISTRATION.json": "df57639493b670c126df34541da029b4ac0bea784bbc0ce1dbb0051f557fd13f",
+    "GENESIS_OMEGA3_ROWS.json": "e46faca4734bcb2f5208d415d914ea551449b1eb79116fc8f70cf6029faaf942",
+    "GENESIS_OMEGA3_RUN_REPORT.json": "e8974809ac670f8e95b74ce0221e25915e53fed8b6f7ae2212094793ad5760b2",
+    "LIMITATIONS.md": "b29b7a578701422eb56d4803f5f4e1c9aa83912c073114b37a68d85c8f2af817",
+    "REPORT.md": "bf1e942b11d00cf4f970e62fed4f67ad1f96d676e8a76fcc5e1ed0e4a4e3aa90",
+    "SALTS.revealed.json": "6db17516f63af9e5f775c4e75f50e8f0efbf8e893206ad1745ac1f1473edafde",
+    "verify_genesis_omega3_offline.py": "de9bf3ca72079faca2da4b29677e4054cbffaaa40811203cfc3ef936b960a2c8"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema": "cain42.ksr23r.trinity-self-audit.v1",
+  "files_audited": 8,
+  "falsework_all_real": true,
+  "falsework_real_count": 8,
+  "keystone_checked_count": 4,
+  "keystone_all_ok": true,
+  "proofloop_candidate_runs": true,
+  "proofloop_candidate_error": "",
+  "proofloop_escape_blocked": true,
+  "trinity_self_audit_passed": true,
+  "files": [
+    {
+      "file": "cain/ksr23r/__init__.py",
+      "bytes": 1282,
+      "falsework_grade": "REAL",
+      "falsework_findings": [],
+      "keystone_checked": true,
+      "keystone_ok": true,
+      "keystone_reasons": []
+    },
+    {
+      "file": "cain/ksr23r/extract.py",
+      "bytes": 3851,
+      "falsework_grade": "REAL",
+      "falsework_findings": [],
+      "keystone_checked": true,
+      "keystone_ok": true,
+      "keystone_reasons": []
+    },
+    {
+      "file": "cain/ksr23r/guard_policy.py",
+      "bytes": 786,
+      "falsework_grade": "REAL",
+      "falsework_findings": [],
+      "keystone_checked": true,
+      "keystone_ok": true,
+      "keystone_reasons": []
+    },
+    {
+      "file": "cain/ksr23r/live_fix.py",
+      "bytes": 10166,
+      "falsework_grade": "REAL",
+      "falsework_findings": [],
+      "keystone_checked": false,
+      "keystone_ok": true,
+      "keystone_reasons": []
+    },
+    {
+      "file": "cain/ksr23r/parity.py",
+      "bytes": 1995,
+      "falsework_grade": "REAL",
+      "falsework_findings": [],
+      "keystone_checked": true,
+      "keystone_ok": true,
+      "keystone_reasons": []
+    },
+    {
+      "file": "cain/ksr23r/run.py",
+      "bytes": 842,
+      "falsework_grade": "REAL",
+      "falsework_findings": [],
+      "keystone_checked": false,
+      "keystone_ok": true,
+      "keystone_reasons": []
+    },
+    {
+      "file": "cain/ksr23r/trinity_audit.py",
+      "bytes": 3738,
+      "falsework_grade": "REAL",
+      "falsework_findings": [],
+      "keystone_checked": false,
+      "keystone_ok": true,
+      "keystone_reasons": []
+    },
+    {
+      "file": "cain/ksr23r/verify_ksr23r_offline.py",
+      "bytes": 9099,
+      "falsework_grade": "REAL",
+      "falsework_findings": [],
+      "keystone_checked": false,
+      "keystone_ok": true,
+      "keystone_reasons": []
+    }
+  ]
+}

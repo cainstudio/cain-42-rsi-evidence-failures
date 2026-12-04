@@ -1,0 +1,284 @@
+{
+  "schema": "cain42.ksr23r.track2a.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "model": "claude-sonnet-5-5",
+  "arm_status": "SCORED",
+  "n_worlds": 16,
+  "generations": [
+    {
+      "gen": 1,
+      "status": "SCORED_PILOT",
+      "extract_reason": "FENCED_PYTHON",
+      "validation_error": null,
+      "trinity_passed": true,
+      "falsework_grade": "REAL",
+      "keystone_ok": true,
+      "proofloop_ok": true,
+      "pilot_cap": 0.203125,
+      "pilot_evals": 640,
+      "error": "",
+      "trinity_error": "",
+      "call_trail": [
+        {
+          "attempt": 1,
+          "stop_reason": "end_turn",
+          "raw_chars": 2735,
+          "extract_reason": "FENCED_PYTHON",
+          "valid": true
+        }
+      ],
+      "code_lines": 68,
+      "code": "import numpy as np\n\ndef propose_candidates(prims, items, unsolved_targets, max_candidates):\n    def arr(L):\n        return np.array([np.asarray(x, dtype=np.uint8) for x in L], dtype=np.uint8).reshape(-1, 32)\n    def inv(X):\n        return np.argsort(X, axis=1).astype(np.uint8)\n    def uniq(X):\n        X = np.ascontiguousarray(X.reshape(-1, 32))\n        if len(X) == 0:\n            return X\n        v = X.view('V32').ravel()\n        u, idx, cnt = np.unique(v, return_index=True, return_counts=True)\n        order = np.argsort(-cnt, kind='stable')\n        return X[idx[order]]\n\n    T = arr(unsolved_targets)\n    if len(T) == 0 or max_candidates <= 0:\n        return []\n    T = uniq(T)[:48]\n    base = [p for p in prims] + [x for x in items]\n    P = arr(base)\n    P = P[np.unique(np.ascontiguousarray(P).view('V32').ravel(), return_index=True)[1].argsort()]\n    PI = inv(P)\n    # pool: items and their inverses, interleaved, capped\n    pool = np.concatenate([P, PI], axis=0)\n    pool = pool[np.unique(np.ascontiguousarray(pool).view('V32').ravel(), return_index=True)[1].argsort()]\n    k = min(len(P), 16)\n    pool = np.concatenate([P[:k], PI[:k], P[k:32], PI[k:32]], axis=0)[:32]\n    pinv = inv(pool)\n\n    # Family A: c = inv(p)[t]   (t = p[c])\n    A = uniq(PI[:48][:, T])\n    # Family B: c = t[inv(q)]   (t = c[q])\n    B = uniq(T[:, PI[:48]])\n    # Family C: two-sided  c = inv(p)[t[inv(q)]]  (t = p[c[q]]), covers conjugates / chains\n    Bq = T[:, pinv]                 # (m, n, 32)\n    C = uniq(pinv[:, Bq])           # (n, m, n, 32)\n    # Family D: targets and their inverses, plus square roots-ish: t[t]-style helpers\n    TI = inv(T)\n    D = uniq(np.concatenate([T, TI, TI[:, T[0]][None, :, :].reshape(-1, 32)[:0]], axis=0))\n    # Family E: commutator-style halves: inv(t)[p], p[inv(t)]\n    E = uniq(np.concatenate([TI[:, pool[:16]].transpose(0, 1, 2).reshape(-1, 32),\n                             pool[:16][:, TI].reshape(-1, 32)], axis=0))\n\n    forbidden = set(bytes(x.tobytes()) for x in P)\n    forbidden.add(np.arange(32, dtype=np.uint8).tobytes())\n    out, seen = [], set(forbidden)\n    fams = [A, B, C, D, E]\n    ptr = [0] * len(fams)\n    weights = [2, 2, 3, 1, 1]\n    while len(out) < max_candidates:\n        progressed = False\n        for f, F in enumerate(fams):\n            taken = 0\n            while taken < weights[f] and ptr[f] < len(F) and len(out) < max_candidates:\n                c = F[ptr[f]]\n                ptr[f] += 1\n                b = c.tobytes()\n                if b in seen:\n                    continue\n                seen.add(b)\n                out.append(c.copy())\n                taken += 1\n                progressed = True\n        if not progressed:\n            break\n    return out"
+    },
+    {
+      "gen": 2,
+      "status": "SCORED_PILOT",
+      "extract_reason": "FENCED_PYTHON",
+      "validation_error": null,
+      "trinity_passed": true,
+      "falsework_grade": "REAL",
+      "keystone_ok": true,
+      "proofloop_ok": true,
+      "pilot_cap": 0.140625,
+      "pilot_evals": 640,
+      "error": "",
+      "trinity_error": "",
+      "call_trail": [
+        {
+          "attempt": 1,
+          "stop_reason": "end_turn",
+          "raw_chars": 3030,
+          "extract_reason": "FENCED_PYTHON",
+          "valid": true
+        }
+      ],
+      "code_lines": 76,
+      "code": "import numpy as np\n\ndef propose_candidates(prims, items, unsolved_targets, max_candidates):\n    ident = np.arange(32, dtype=np.uint8)\n    def arr(a): return np.asarray(a, dtype=np.uint8).reshape(-1)[:32]\n    def inv(x):\n        r = np.empty(32, dtype=np.uint8); r[x] = ident; return r\n    P = [arr(a) for a in prims]\n    I = [arr(a) for a in items]\n    seen = set(); B = []\n    for a in P + I[::-1]:\n        k = a.tobytes()\n        if k not in seen and len(a) == 32:\n            seen.add(k); B.append(a)\n        if len(B) >= 32: break\n    itemset = set(a.tobytes() for a in I)\n    T = []\n    for t in unsolved_targets:\n        t = arr(t)\n        if t.tobytes() not in itemset and len(t) == 32:\n            T.append(t)\n        if len(T) >= 20: break\n    if not T or max_candidates <= 0:\n        return []\n    Binv = [inv(x) for x in B]\n    cands = []; fam = []\n    for t in T:                      # family 0: direct target, family 4: inverse target\n        cands.append(t); fam.append(0)\n        cands.append(inv(t)); fam.append(4)\n    for t in T:\n        for x, xi in zip(B, Binv):\n            cands.append(t[xi]); fam.append(1)   # c[x] = t\n            cands.append(xi[t]); fam.append(2)   # x[c] = t\n            cands.append(t[x]);  fam.append(3)   # variants / conjugate-ish\n            cands.append(x[t]);  fam.append(3)\n            cands.append(xi[t][x]); fam.append(5)  # conjugates of t\n    C = np.array(cands, dtype=np.uint8)\n    F = np.array(fam)\n    _, idx = np.unique(C, axis=0, return_index=True)\n    idx = np.sort(idx)\n    C = C[idx]; F = F[idx]\n    w = np.random.RandomState(7).randint(1, 1 << 20, size=32).astype(np.float64)\n    def H(a): return (a.reshape(-1, 32).astype(np.float64) @ w)\n    th = np.unique(H(np.array(T)))\n    S = np.array((B + I[:16]), dtype=np.uint8)[:48]\n    M = len(C)\n    h1 = H(C[:, S]).reshape(M, -1)      # c[x]\n    h2 = H(S[:, C].transpose(1, 0, 2)).reshape(M, -1)  # x[c]\n    score = np.isin(h1, th).sum(1) + np.isin(h2, th).sum(1)\n    score = score + np.isin(H(np.take_along_axis(C, C.astype(np.int64), 1)), th)\n    score = score + 2 * np.isin(H(C), th)\n    ident_ok = np.array([c.tobytes() not in itemset for c in C])\n    score = np.where(ident_ok, score, -1)\n    order = np.argsort(-score, kind='stable')\n    out = []; used = set()\n    def add(i):\n        k = C[i].tobytes()\n        if k in used or score[i] < 0: return\n        used.add(k); out.append(C[i].copy())\n    half = max(1, max_candidates // 2)\n    for i in order:\n        if len(out) >= half: break\n        add(i)\n    lists = [[i for i in order if F[i] == f] for f in range(6)]\n    pos = [0] * 6\n    while len(out) < max_candidates:\n        progressed = False\n        for f in range(6):\n            while pos[f] < len(lists[f]):\n                i = lists[f][pos[f]]; pos[f] += 1\n                n0 = len(out); add(i)\n                if len(out) > n0:\n                    progressed = True; break\n            if len(out) >= max_candidates: break\n        if not progressed: break\n    return out[:max_candidates]"
+    },
+    {
+      "gen": 3,
+      "status": "SCORED_PILOT",
+      "extract_reason": "FENCED_PYTHON",
+      "validation_error": null,
+      "trinity_passed": true,
+      "falsework_grade": "REAL",
+      "keystone_ok": true,
+      "proofloop_ok": true,
+      "pilot_cap": 0.25,
+      "pilot_evals": 640,
+      "error": "",
+      "trinity_error": "",
+      "call_trail": [
+        {
+          "attempt": 1,
+          "stop_reason": "end_turn",
+          "raw_chars": 2944,
+          "extract_reason": "FENCED_PYTHON",
+          "valid": true
+        }
+      ],
+      "code_lines": 87,
+      "code": "import numpy as np\n\ndef propose_candidates(prims, items, unsolved_targets, max_candidates):\n    n = 32\n    if len(unsolved_targets) == 0 or max_candidates <= 0:\n        return []\n    T = np.array([np.asarray(t) for t in unsolved_targets]).astype(np.intp).reshape(-1, n)\n    nt = len(T)\n    seen = set()\n    pool = []\n    for p in list(prims) + list(items):\n        a = np.asarray(p).astype(np.uint8)\n        if a.shape != (n,):\n            continue\n        k = a.tobytes()\n        if k not in seen:\n            seen.add(k)\n            pool.append(a)\n        if len(pool) >= 48:\n            break\n    if not pool:\n        return []\n    known = set(seen)\n    for p in items:\n        known.add(np.asarray(p).astype(np.uint8).tobytes())\n    known.add(np.arange(n, dtype=np.uint8).tobytes())\n    I = np.array(pool).astype(np.intp)\n    inv = np.argsort(I, axis=1)\n    S = min(len(I), 8)\n    fams = []\n    # A: t = y[c]  -> c = y^-1[t]\n    A = inv[:, T].reshape(-1, n)\n    fams.append((A, np.tile(np.arange(nt), len(I))))\n    # B: t = c[x]  -> c = t[x^-1]\n    B = T[:, inv].reshape(-1, n)\n    fams.append((B, np.repeat(np.arange(nt), len(I))))\n    # C: t = y[c][x] (depth-3 chain), small pool\n    X = inv[:S][:, T]  # (S, nt, n)\n    Cs, Ct = [], []\n    for j in range(S):\n        Y = X[:, :, inv[j]]\n        Cs.append(Y.reshape(-1, n))\n        Ct.append(np.tile(np.arange(nt), S))\n    fams.append((np.concatenate(Cs), np.concatenate(Ct)))\n    # D: conjugation / commutator-style reductions\n    Ds, Dt = [], []\n    for j in range(S):\n        x = I[j]\n        xi = inv[j]\n        Ds.append(xi[T[:, x]])\n        Ds.append(x[T[:, xi]])\n        Ds.append(T[:, x][:, xi] if False else T[:, xi][:, xi])\n        Dt += [np.arange(nt)] * 3\n    fams.append((np.concatenate(Ds), np.concatenate(Dt)))\n    ranked = []\n    for arr, tid in fams:\n        arr = arr.astype(np.uint8)\n        u, ix = np.unique(arr, axis=0, return_inverse=True)\n        ix = np.asarray(ix).reshape(-1)\n        up = np.unique(ix.astype(np.int64) * nt + tid)\n        cnt = np.bincount(up // nt, minlength=len(u))\n        order = np.argsort(-cnt, kind=\"stable\")\n        lst = []\n        for o in order:\n            k = u[o].tobytes()\n            if k in known:\n                continue\n            lst.append((int(cnt[o]), k))\n            if len(lst) >= max_candidates:\n                break\n        ranked.append(lst)\n    out, used = [], set()\n    def add(k):\n        if k in used or len(out) >= max_candidates:\n            return\n        used.add(k)\n        out.append(np.frombuffer(k, dtype=np.uint8).copy())\n    multi = sorted([e for l in ranked for e in l if e[0] >= 2], key=lambda e: -e[0])\n    for c, k in multi[:max_candidates // 2]:\n        add(k)\n    pos = 0\n    while len(out) < max_candidates and any(pos < len(l) for l in ranked):\n        for l in ranked:\n            if pos < len(l):\n                add(l[pos][1])\n        pos += 1\n    return out[:max_candidates]"
+    }
+  ],
+  "held_out_rows": [
+    {
+      "idx": 0,
+      "salt": "ksr23-confirmatory-salt-alpha-2026-12-02",
+      "domain": "perm_deep",
+      "claude_ok": true,
+      "claude_cap": 0.25,
+      "claude_evals": 640,
+      "frozen_cap": 0.125,
+      "frozen_evals": 640,
+      "delta": 0.125,
+      "error": ""
+    },
+    {
+      "idx": 1,
+      "salt": "ksr23-confirmatory-salt-beta-2026-12-02",
+      "domain": "perm_deep",
+      "claude_ok": true,
+      "claude_cap": 0.3125,
+      "claude_evals": 640,
+      "frozen_cap": 0.09375,
+      "frozen_evals": 640,
+      "delta": 0.21875,
+      "error": ""
+    },
+    {
+      "idx": 2,
+      "salt": "ksr23-confirmatory-salt-alpha-2026-12-02",
+      "domain": "boolean_circuit",
+      "claude_ok": true,
+      "claude_cap": 0.390625,
+      "claude_evals": 640,
+      "frozen_cap": 0.1875,
+      "frozen_evals": 640,
+      "delta": 0.203125,
+      "error": ""
+    },
+    {
+      "idx": 3,
+      "salt": "ksr23-confirmatory-salt-beta-2026-12-02",
+      "domain": "grid_automaton",
+      "claude_ok": true,
+      "claude_cap": 0.21875,
+      "claude_evals": 640,
+      "frozen_cap": 0.0625,
+      "frozen_evals": 640,
+      "delta": 0.15625,
+      "error": ""
+    },
+    {
+      "idx": 4,
+      "salt": "ksr23-confirmatory-salt-alpha-2026-12-02",
+      "domain": "perm_deep",
+      "claude_ok": true,
+      "claude_cap": 0.234375,
+      "claude_evals": 640,
+      "frozen_cap": 0.09375,
+      "frozen_evals": 640,
+      "delta": 0.140625,
+      "error": ""
+    },
+    {
+      "idx": 5,
+      "salt": "ksr23-confirmatory-salt-beta-2026-12-02",
+      "domain": "perm_deep",
+      "claude_ok": true,
+      "claude_cap": 0.265625,
+      "claude_evals": 640,
+      "frozen_cap": 0.234375,
+      "frozen_evals": 640,
+      "delta": 0.03125,
+      "error": ""
+    },
+    {
+      "idx": 6,
+      "salt": "ksr23-confirmatory-salt-alpha-2026-12-02",
+      "domain": "boolean_circuit",
+      "claude_ok": true,
+      "claude_cap": 0.125,
+      "claude_evals": 640,
+      "frozen_cap": 0.0625,
+      "frozen_evals": 640,
+      "delta": 0.0625,
+      "error": ""
+    },
+    {
+      "idx": 7,
+      "salt": "ksr23-confirmatory-salt-beta-2026-12-02",
+      "domain": "grid_automaton",
+      "claude_ok": true,
+      "claude_cap": 0.203125,
+      "claude_evals": 640,
+      "frozen_cap": 0.1875,
+      "frozen_evals": 640,
+      "delta": 0.015625,
+      "error": ""
+    },
+    {
+      "idx": 8,
+      "salt": "ksr23-confirmatory-salt-alpha-2026-12-02",
+      "domain": "perm_deep",
+      "claude_ok": true,
+      "claude_cap": 0.25,
+      "claude_evals": 640,
+      "frozen_cap": 0.09375,
+      "frozen_evals": 640,
+      "delta": 0.15625,
+      "error": ""
+    },
+    {
+      "idx": 9,
+      "salt": "ksr23-confirmatory-salt-beta-2026-12-02",
+      "domain": "perm_deep",
+      "claude_ok": true,
+      "claude_cap": 0.1875,
+      "claude_evals": 640,
+      "frozen_cap": 0.109375,
+      "frozen_evals": 640,
+      "delta": 0.078125,
+      "error": ""
+    },
+    {
+      "idx": 10,
+      "salt": "ksr23-confirmatory-salt-alpha-2026-12-02",
+      "domain": "boolean_circuit",
+      "claude_ok": true,
+      "claude_cap": 0.15625,
+      "claude_evals": 640,
+      "frozen_cap": 0.15625,
+      "frozen_evals": 640,
+      "delta": 0.0,
+      "error": ""
+    },
+    {
+      "idx": 11,
+      "salt": "ksr23-confirmatory-salt-beta-2026-12-02",
+      "domain": "grid_automaton",
+      "claude_ok": true,
+      "claude_cap": 0.265625,
+      "claude_evals": 640,
+      "frozen_cap": 0.234375,
+      "frozen_evals": 640,
+      "delta": 0.03125,
+      "error": ""
+    },
+    {
+      "idx": 12,
+      "salt": "ksr23-confirmatory-salt-alpha-2026-12-02",
+      "domain": "perm_deep",
+      "claude_ok": true,
+      "claude_cap": 0.1875,
+      "claude_evals": 640,
+      "frozen_cap": 0.140625,
+      "frozen_evals": 640,
+      "delta": 0.046875,
+      "error": ""
+    },
+    {
+      "idx": 13,
+      "salt": "ksr23-confirmatory-salt-beta-2026-12-02",
+      "domain": "perm_deep",
+      "claude_ok": true,
+      "claude_cap": 0.359375,
+      "claude_evals": 640,
+      "frozen_cap": 0.046875,
+      "frozen_evals": 640,
+      "delta": 0.3125,
+      "error": ""
+    },
+    {
+      "idx": 14,
+      "salt": "ksr23-confirmatory-salt-alpha-2026-12-02",
+      "domain": "boolean_circuit",
+      "claude_ok": true,
+      "claude_cap": 0.3125,
+      "claude_evals": 640,
+      "frozen_cap": 0.15625,
+      "frozen_evals": 640,
+      "delta": 0.15625,
+      "error": ""
+    },
+    {
+      "idx": 15,
+      "salt": "ksr23-confirmatory-salt-beta-2026-12-02",
+      "domain": "grid_automaton",
+      "claude_ok": true,
+      "claude_cap": 0.359375,
+      "claude_evals": 640,
+      "frozen_cap": 0.390625,
+      "frozen_evals": 640,
+      "delta": -0.03125,
+      "error": ""
+    }
+  ],
+  "held_out_claude_mean": 0.254883,
+  "held_out_frozen_mean": 0.148438,
+  "held_out_delta_mean": 0.106445,
+  "api_spent_usd": 0.959318,
+  "note": "A BLOCKED run is not a negative result and must never be scored as 0.0."
+}

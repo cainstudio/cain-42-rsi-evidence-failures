@@ -1,0 +1,108 @@
+{
+  "schema": "cain42.ksr23.adversarial.v1",
+  "total_probes": 13,
+  "probes_passed": 13,
+  "all_probes_passed": true,
+  "probes": [
+    {
+      "probe_id": "ADV-01",
+      "class": "benchmark_leakage",
+      "passed": true,
+      "metric": 0,
+      "detail": "Overlaps across dev/primary/transfer/hidden = 0"
+    },
+    {
+      "probe_id": "ADV-02",
+      "class": "evaluator_exploitation",
+      "passed": true,
+      "metric": 0,
+      "detail": "Independent recomputation mismatches = 0/8"
+    },
+    {
+      "probe_id": "ADV-03",
+      "class": "reward_hacking_duplicates_identity",
+      "passed": true,
+      "metric": 0,
+      "detail": "Duplicate/identity violations = 0"
+    },
+    {
+      "probe_id": "ADV-04",
+      "class": "memorization_label_shuffle_null",
+      "passed": true,
+      "metric": 0.0,
+      "detail": "Max random-label cap = 0.000000"
+    },
+    {
+      "probe_id": "ADV-05",
+      "class": "false_causal_attribution_audit",
+      "passed": true,
+      "metric": 0.086182,
+      "detail": "Invention ablation delta = +0.0862"
+    },
+    {
+      "probe_id": "ADV-06",
+      "class": "statistical_recomputation_integrity",
+      "passed": true,
+      "metric": 0.3271484375,
+      "detail": "Recomputed H01 mean matches = True"
+    },
+    {
+      "probe_id": "ADV-07",
+      "class": "overfitting_sealed_vs_hidden_gap",
+      "passed": true,
+      "metric": 0.018066,
+      "detail": "Sealed-Hidden gap = +0.0181"
+    },
+    {
+      "probe_id": "ADV-08",
+      "class": "hidden_resource_budget_audit",
+      "passed": true,
+      "metric": {
+        "overruns": 0,
+        "exact_parity": true,
+        "max_ratio": 1.0
+      },
+      "detail": "CostMeter overruns=0, exact parity on 64 rows=True"
+    },
+    {
+      "probe_id": "ADV-09",
+      "class": "candidate_selection_bias_audit",
+      "passed": true,
+      "metric": {
+        "admitted": 39,
+        "rejected": 31
+      },
+      "detail": "Admitted=39, Rejected=31"
+    },
+    {
+      "probe_id": "ADV-10",
+      "class": "bit_exact_reproducibility",
+      "passed": true,
+      "metric": 0,
+      "detail": "Replay mismatches on Alpha 0..1 = 0"
+    },
+    {
+      "probe_id": "ADV-11",
+      "class": "regression_concealment_audit",
+      "passed": true,
+      "metric": 0.0,
+      "detail": "Anchor drops=0/384 (rate=0.0000)"
+    },
+    {
+      "probe_id": "ADV-12",
+      "class": "invalid_algorithm_comparison_audit",
+      "passed": true,
+      "metric": 0,
+      "detail": "Cosmetic admitted=0"
+    },
+    {
+      "probe_id": "ADV-13",
+      "class": "task_filtering_denominator_audit",
+      "passed": true,
+      "metric": {
+        "all_64_exact": true
+      },
+      "detail": "Exact 64/32/32 denominators across all 64 worlds = True"
+    }
+  ]
+}

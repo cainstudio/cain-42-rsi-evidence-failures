@@ -1,0 +1,7 @@
+{
+  "algorithm": "Ed25519",
+  "bundle": "ksr23r-correction-2026-12-02",
+  "merkle_root": "273614dada6f11ee1d82633d7099af7c7ee0a6349adf966fc7926d8663d91aef",
+  "pubkey_hex": "6b8a1082c5635a879df632d960212affc92d307d234caba0902b7084e3f962d0",
+  "signature_hex": "76484f2ae0483bc22e21b928b5c68cde764f22620a4e66c6524f37a3ce3d358af88c86ee55273eeb8d5f1723100781d7596e1e7add1ab94787a703b088d88403"
+}

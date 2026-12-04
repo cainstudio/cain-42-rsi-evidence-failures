@@ -1,0 +1,48 @@
+{
+  "schema": "cain42.genesis_omega3.preregistration.v1",
+  "study": "GENESIS-OMEGA3",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+  "frozen_at": "2026-11-30T07:19:10Z",
+  "salt_commitment_sha256": "3c27c3a288a370b015d9cc394cf1a394f5395a9c8c2f25759e98bb5eb9cf0222",
+  "code_sha256": {
+    "cain/evidence_genesis/rsi_benchmark.py": "cbc4eaf2624ba1a3a4b285f67e64720c5830fd785cdadadeaa7dee3236cdde73",
+    "cain/evidence_genesis/anthropic_engine.py": "d8a2d20767502846439a2858799bcd4b4518aeacd7a20975b0e1817874fd8f3a",
+    "scripts/evidence_genesis/run_rsi_experiments.py": "b91dc0cf455674c79f54f42e0792da8b4de78b5f1ed21af01e4b734730cc264c"
+  },
+  "budget_controls": {
+    "hard_ceiling_usd": 10.0,
+    "working_budget_usd": 8.0,
+    "reserve_usd": 2.0,
+    "task_evaluation_budget": 56,
+    "candidates_per_strategy": 6
+  },
+  "models": {
+    "primary_reasoning": "claude-sonnet-5-5",
+    "fast_exploration": "claude-haiku-5-5"
+  },
+  "design": {
+    "salts": 3,
+    "dev_families": [
+      "F1_LINEAR_MOD",
+      "F2_WINDOW_STAT",
+      "F3_COND_BRANCH",
+      "F4_COMPOSED_PIPE"
+    ],
+    "unseen_families": [
+      "U1_RESIDUAL_DIFF",
+      "U2_MULTI_SCALE"
+    ],
+    "sealed_in_family_tasks_per_salt": 32,
+    "sealed_unseen_tasks_per_salt": 12,
+    "total_sealed_in_family": 96,
+    "total_sealed_unseen": 36
+  },
+  "hypotheses": {
+    "H_A_improver_quality": "Anthropic-assisted discovery beats EVO at matched proposal & task budgets on 96 sealed tasks (exact McNemar p<0.05 after Holm, positive on >=2/3 salts).",
+    "H_B_improver_on_improver": "Modified improver I1 (selected from dev diagnostics only) beats G0 baseline improver on 96 fresh sealed tasks at identical budget B=56 (p<0.05, >=2/3 salts).",
+    "H_C_multigen_g2_over_g1": "Second-generation improver G2 (modified from G1 residual failures) beats G1 on 96 fresh sealed tasks (p<0.05); if G2 plateaus or regresses, record honestly as NOT_SUPPORTED.",
+    "H_D_strategy_competition": "Compare 6 discovery strategies (EVO, HYP, SYNTH, FAIL, ANTHROPIC, HYBRID) at matched budgets across 3 salts; report exact ranking and pairwise McNemar stats.",
+    "H_E_unseen_generalization": "Winning dev-discovered improver transfers to 36 strictly unseen tasks (U1_RESIDUAL_DIFF, U2_MULTI_SCALE) beating G0 (p<0.05).",
+    "H_F_retention": "G1/G2 retain >=95% of capabilities already solved by G0 on sealed tasks (lost <= 5% of G0 solved)."
+  }
+}

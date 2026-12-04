@@ -1,0 +1,190 @@
+{
+  "schema": "cain42.ksr23r.final-verification.v1",
+  "verified_at": "2026-12-02T15:44:17Z",
+  "bundle": "ksr23r-correction-2026-12-02",
+  "merkle_root": "273614dada6f11ee1d82633d7099af7c7ee0a6349adf966fc7926d8663d91aef",
+  "verifier_passed": 17,
+  "verifier_total": 17,
+  "verifier_all_passed": true,
+  "tamper": {
+    "schema": "cain42.ksr23r.tamper.v1",
+    "total": 10,
+    "rejected": 10,
+    "all_rejected": true,
+    "cases": [
+      {
+        "mutation": "M01_RESULTS_DELTA",
+        "resigned": false,
+        "rejected": true,
+        "failed_checks": [
+          "manifest_file_hashes_exact"
+        ]
+      },
+      {
+        "mutation": "M02_HYPOTHESIS_DECISION",
+        "resigned": false,
+        "rejected": true,
+        "failed_checks": [
+          "manifest_file_hashes_exact"
+        ]
+      },
+      {
+        "mutation": "M03_PARITY_ROW",
+        "resigned": false,
+        "rejected": true,
+        "failed_checks": [
+          "manifest_file_hashes_exact",
+          "exact_compute_parity_all_rows"
+        ]
+      },
+      {
+        "mutation": "M04_TRACK2A_STATUS",
+        "resigned": false,
+        "rejected": true,
+        "failed_checks": [
+          "manifest_file_hashes_exact",
+          "track2a_blocked_never_scored_as_zero",
+          "h19r_state_consistent"
+        ]
+      },
+      {
+        "mutation": "M05_LIVE_NEGATIVE",
+        "resigned": false,
+        "rejected": true,
+        "failed_checks": [
+          "manifest_file_hashes_exact",
+          "h19r_state_consistent"
+        ]
+      },
+      {
+        "mutation": "M06_CORRECTION_STATUS",
+        "resigned": false,
+        "rejected": true,
+        "failed_checks": [
+          "manifest_file_hashes_exact"
+        ]
+      },
+      {
+        "mutation": "M07_DROP_REQUIRED_FILE",
+        "resigned": false,
+        "rejected": true,
+        "failed_checks": [
+          "required_files_present"
+        ]
+      },
+      {
+        "mutation": "M08_SEALED_FINGERPRINT",
+        "resigned": false,
+        "rejected": true,
+        "failed_checks": [
+          "manifest_file_hashes_exact",
+          "sealed_ksr23_untouched"
+        ]
+      },
+      {
+        "mutation": "M09_EXTERNAL_REPRO",
+        "resigned": false,
+        "rejected": true,
+        "failed_checks": [
+          "manifest_file_hashes_exact",
+          "external_reproduction_still_zero"
+        ]
+      },
+      {
+        "mutation": "M10_RESIGNED_SEMANTIC",
+        "resigned": true,
+        "rejected": true,
+        "failed_checks": [
+          "h19r_state_consistent"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "check": "required_files_present",
+      "passed": true,
+      "detail": "missing=[]"
+    },
+    {
+      "check": "manifest_file_hashes_exact",
+      "passed": true,
+      "detail": "manifest=15 actual=15"
+    },
+    {
+      "check": "rfc6962_merkle_root_match",
+      "passed": true,
+      "detail": "root=273614dada6f11ee..."
+    },
+    {
+      "check": "ed25519_signature_valid",
+      "passed": true,
+      "detail": "pubkey=6b8a1082c5635a87..."
+    },
+    {
+      "check": "rows_present",
+      "passed": true,
+      "detail": "rows=64"
+    },
+    {
+      "check": "exact_compute_parity_all_rows",
+      "passed": true,
+      "detail": "violations=[] (0)"
+    },
+    {
+      "check": "semantic_hypotheses_recomputed",
+      "passed": true,
+      "detail": "recomputed 8 contrasts"
+    },
+    {
+      "check": "matched_noncomposition_arm_reported",
+      "passed": true,
+      "detail": "min=168 max=4866 median=542"
+    },
+    {
+      "check": "track2a_scored_with_denominator",
+      "passed": true,
+      "detail": "n=16"
+    },
+    {
+      "check": "h19r_state_consistent",
+      "passed": true,
+      "detail": "H19R=SUPPORTED track2a=SCORED"
+    },
+    {
+      "check": "original_negatives_preserved",
+      "passed": true,
+      "detail": "count=2"
+    },
+    {
+      "check": "correction_matrix_complete",
+      "passed": true,
+      "detail": "ids=['C1', 'C2', 'C3', 'C4', 'C5', 'C6', 'C7', 'C8']"
+    },
+    {
+      "check": "depth3_diagnostic_present",
+      "passed": true,
+      "detail": "n=64"
+    },
+    {
+      "check": "trinity_self_audit_passed",
+      "passed": true,
+      "detail": "falsework=8/8 keystone=True"
+    },
+    {
+      "check": "sealed_ksr23_untouched",
+      "passed": true,
+      "detail": "root=6e348f928af269fe..."
+    },
+    {
+      "check": "status_line_and_entity",
+      "passed": true,
+      "detail": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED"
+    },
+    {
+      "check": "external_reproduction_still_zero",
+      "passed": true,
+      "detail": "external=0"
+    }
+  ]
+}

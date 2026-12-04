@@ -1,0 +1,110 @@
+{
+  "schema": "cain42.ksr23r.report.v1",
+  "study": "KSR-23R",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-02T15:44:14Z",
+  "bundle": "ksr23r-correction-2026-12-02",
+  "purpose": "Wave-0 correction of the sealed KSR-23 record; no sealed artifact is modified.",
+  "sealed_bundle": "ksr23-trinity-verified-rsi-2026-12-02",
+  "sealed_merkle_root": "6e348f928af269fe42a27dbeb80317de06fd22bd3b20dce66f944dd6c4c52265",
+  "external_reproductions_completed": 0,
+  "external_reproduction_status": "EXTERNAL_REPRODUCTION_PENDING",
+  "summary": {
+    "parity_all_exact": true,
+    "contrasts": {
+      "H01R": {
+        "delta": 0.327148,
+        "holm_p": 0.0,
+        "mde80": 0.04654,
+        "decision": "CONFIRMED",
+        "supported": true
+      },
+      "H02R": {
+        "delta": 0.229004,
+        "holm_p": 0.0,
+        "mde80": 0.056258,
+        "decision": "CONFIRMED",
+        "supported": true
+      },
+      "H03R": {
+        "delta": 0.251221,
+        "holm_p": 0.0,
+        "mde80": 0.048257,
+        "decision": "CONFIRMED",
+        "supported": true
+      },
+      "H04R": {
+        "delta": 0.31958,
+        "holm_p": 0.0,
+        "mde80": 0.047849,
+        "decision": "CONFIRMED",
+        "supported": true
+      },
+      "H06R": {
+        "delta": 0.22583,
+        "holm_p": 0.0,
+        "mde80": 0.051293,
+        "decision": "CONFIRMED",
+        "supported": true
+      },
+      "H07R": {
+        "delta": 0.194092,
+        "holm_p": 0.0,
+        "mde80": 0.052696,
+        "decision": "CONFIRMED",
+        "supported": true
+      },
+      "H13R": {
+        "delta": 0.072021,
+        "holm_p": 0.0015830435,
+        "mde80": 0.058351,
+        "decision": "UNDERPOWERED",
+        "supported": false
+      },
+      "H11R": {
+        "delta": 0.092529,
+        "holm_p": 1.5e-08,
+        "mde80": 0.035416,
+        "decision": "CONFIRMED",
+        "supported": true
+      }
+    },
+    "h19r": {
+      "id": "H19R",
+      "name": "LIVE_CLAUDE_FREE_FORM_INVENTION",
+      "sesoi": 0.04,
+      "arm_status": "SCORED",
+      "n_worlds": 16,
+      "pooled_mean_diff": 0.106445,
+      "sd": 0.092916,
+      "p_one_sided_t": 0.00017964792898085216,
+      "mde80": 0.057758,
+      "p_vs_sesoi": 0.005956164303483775,
+      "power_for_sesoi": "UNDERPOWERED",
+      "status": "SUPPORTED",
+      "decision": "CONFIRMED"
+    },
+    "track2a": "SCORED",
+    "adversarial": "13/13",
+    "depth3": {
+      "KSR23_FULL": {
+        "mean": 0.050293,
+        "n": 64
+      },
+      "FROZEN_KSR21": {
+        "mean": 0.015625,
+        "n": 64
+      },
+      "NR_2X": {
+        "mean": 0.022461,
+        "n": 64
+      }
+    }
+  },
+  "limits": [
+    "The substrate is still constructed; this is a correction of controls, not new capability.",
+    "Depth-3 probe is a diagnostic, not a gated endpoint.",
+    "External reproduction remains 0."
+  ]
+}
